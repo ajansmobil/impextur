@@ -577,74 +577,126 @@
     {
       "name": "Contact 6",
       "desing": {
-        "max": "1200px",
+        "max": "1240px",
         "badge": {
-          "tr": "Teklif Al",
-          "en": "Get a Quote"
+          "tr": "İLETİŞİM & TEKLİF",
+          "en": "CONTACT & QUOTE"
         },
         "title": {
-          "tr": "IMPEXTUR ile İletişime Geçin",
-          "en": "Contact IMPEXTUR"
+          "tr": "Amerika'ya Gönderiminiz İçin Hızlı Teklif Alın",
+          "en": "Request a Turkey-to-USA Freight Quote"
         },
         "description": {
-          "tr": "Türkiye'den ABD'ye kargo ve ihracat süreçleriniz için telefonla bize ulaşın.",
-          "en": "Contact us by phone for your Turkey-to-USA cargo and export operations."
+          "tr": "Türkiye'den ABD'ye kapıdan kapıya taşımacılık, Florida depolama ve hukuk desteği için doğrudan arayın, e-posta gönderin veya teklif formunu doldurun.",
+          "en": "Call directly, email our operations desk, or submit your cargo details for door-to-door Turkey-to-USA freight, Florida warehousing, and US legal support."
+        },
+        "mailSubject": {
+          "tr": "IMPEXTUR Teklif Talebi",
+          "en": "IMPEXTUR Freight Quote Request"
         },
         "phone": "+90 342 221 00 02",
-        "email": "info@impextur.com",
-        "address": {
-          "tr": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep",
-          "en": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep, Turkey"
-        },
-        "hours": {
-          "tr": "Pzt-Cum: 09:00 - 18:00",
-          "en": "Mon-Fri: 09:00 - 18:00"
-        },
-        "addressTitle": {
-          "tr": "Adres",
-          "en": "Address"
-        },
+        "phoneRaw": "+903422210002",
         "phoneTitle": {
           "tr": "Telefon",
           "en": "Phone"
         },
-        "phoneRaw": "+903422210002",
+        "phoneHint": {
+          "tr": "Operasyon ekibimizle doğrudan görüşün",
+          "en": "Speak directly with our freight team"
+        },
+        "phoneCta": {
+          "tr": "Hemen Ara",
+          "en": "Call Now"
+        },
+        "email": "info@impextur.com",
         "emailTitle": {
           "tr": "E-posta",
-          "en": "E-mail"
+          "en": "Email"
         },
+        "emailHint": {
+          "tr": "Teklif ve evraklarınız için tek adres",
+          "en": "Single address for quotes and documents"
+        },
+        "emailCta": {
+          "tr": "E-posta Gönder",
+          "en": "Send Email"
+        },
+        "formTitle": {
+          "tr": "Teklif Formu",
+          "en": "Quote Request Form"
+        },
+        "formHint": {
+          "tr": "Ürün ve ABD varış şehrini yazın, size özel rota ve fiyat iletelim.",
+          "en": "Share your product and US destination city for a tailored freight quote."
+        },
+        "nameLabel": {
+          "tr": "Adınız Soyadınız",
+          "en": "Full Name"
+        },
+        "namePlaceholder": {
+          "tr": "Adınız Soyadınız",
+          "en": "Your full name"
+        },
+        "emailLabel": {
+          "tr": "E-posta",
+          "en": "Email"
+        },
+        "emailPlaceholder": {
+          "tr": "E-posta adresiniz",
+          "en": "Your email address"
+        },
+        "phoneLabel": {
+          "tr": "Telefon",
+          "en": "Phone"
+        },
+        "phonePlaceholder": {
+          "tr": "Telefon numaranız",
+          "en": "Your phone number"
+        },
+        "productLabel": {
+          "tr": "Göndermek İstediğiniz Ürün",
+          "en": "Product to Ship"
+        },
+        "productPlaceholder": {
+          "tr": "Örn. mobilya, gıda, makine parçası, tekstil",
+          "en": "e.g., furniture, food goods, machinery parts, textiles"
+        },
+        "destinationLabel": {
+          "tr": "Varış Şehri (ABD)",
+          "en": "US Destination City"
+        },
+        "destinationPlaceholder": {
+          "tr": "Örn. Miami (FL), New York (NY), Chicago (IL)",
+          "en": "e.g., Miami (FL), New York (NY), Houston (TX)"
+        },
+        "messageLabel": {
+          "tr": "Mesajınız",
+          "en": "Message"
+        },
+        "messagePlaceholder": {
+          "tr": "Tahmini hacim/ağırlık, palet sayısı veya teslimat beklentinizi yazın...",
+          "en": "Estimated volume/weight, pallet count, timeline, or special requirements..."
+        },
+        "submitText": {
+          "tr": "Teklif Talebi Gönder",
+          "en": "Send Quote Request"
+        },
+        "formAction": "",
         "hoursTitle": {
           "tr": "Çalışma Saatleri",
           "en": "Working Hours"
         },
-        "namePlaceholder": {
-          "tr": "Adınız Soyadınız",
-          "en": "Your Full Name"
+        "hours": {
+          "tr": "Pazartesi–Cuma, 09:00–18:00",
+          "en": "Monday–Friday, 09:00–18:00"
         },
-        "emailPlaceholder": {
-          "tr": "E-posta Adresiniz",
-          "en": "Your E-mail Address"
+        "addressTitle": {
+          "tr": "Merkez Ofis",
+          "en": "Head Office"
         },
-        "phonePlaceholder": {
-          "tr": "Telefon Numaranız",
-          "en": "Your Phone Number"
-        },
-        "servicePlaceholder": {
-          "tr": "Hizmet Seçiniz",
-          "en": "Select a Service"
-        },
-        "services": {
-          "tr": "alim|Kapıdan Teslim Alım|nakliye|Deniz & Hava Nakliye (Florida)|gumruk|ABD Gümrük İşlemleri|depo|Florida 10.000 m² Depo|dagitim|ABD Geneli Dağıtım (LTL/FTL)|hukuk|ABD Hukuk Desteği|ithalat|İthalat|transit|Transit Ticaret|danismanlik|Dış Ticaret Danışmanlığı",
-          "en": "pickup|Door-to-Door Pickup|freight|Ocean & Air Freight (Florida)|customs|US Customs Clearance|warehouse|10,000 m² Florida Warehouse|distribution|Nationwide USA Distribution (LTL/FTL)|legal|US Legal Support|import|Import|transit|Transit Trade|consulting|Trade Consulting"
-        },
-        "messagePlaceholder": {
-          "tr": "Mesajınız...",
-          "en": "Your message..."
-        },
-        "formAction": "",
-        "submitText": {
-          "tr": "Mesaj Gönder",
-          "en": "Send Message"
+        "address": {
+          "tr": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep",
+          "en": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep, Turkey"
         }
       },
       "category": "contact",
@@ -866,16 +918,16 @@
         "stil": "bolunmus",
         "max": "1240px",
         "ust": {
-          "tr": "TÜRKİYE → ABD KARGO & İHRACAT",
-          "en": "TURKEY → USA CARGO & EXPORT"
+          "tr": "TÜRKİYE'NİN AMERİKA'YA AÇILAN KARGO KAPISI",
+          "en": "DIRECT TURKEY → USA FREIGHT CORRIDOR"
         },
         "baslik": {
-          "tr": "Türkiye'den ABD'ye Tek Elden Lojistik ve İhracat",
-          "en": "End-to-End Cargo and Export from Turkey to the USA"
+          "tr": "Türkiye → ABD Hattında Güvenilen Lider Taşımacı",
+          "en": "Your Trusted Freight Partner from Turkey to the USA"
         },
         "metin": {
-          "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava, gümrük, depo, dağıtım, hukuk. Florida'da 10.000 m² depomuzla yükünüzü güvenle ABD'nin her noktasına ulaştırıyoruz.",
-          "en": "All-in-one from Turkey to the USA: door-to-door pickup, ocean + air freight, US customs, Florida warehouse, nationwide distribution, and legal support. Backed by our 10,000 m² facility in Florida."
+          "tr": "Kapıdan teslim alım, deniz ve hava nakliye, ABD gümrük işlemleri, Florida'da 10.000 m² depomuzda depolama ve ABD geneline dağıtım — tüm süreçte tek muhatap.",
+          "en": "Factory-door pickup in Turkey, ocean & air freight, US customs clearance, storage at our 10,000 m² Florida warehouse, and nationwide US delivery — all under one dedicated team."
         },
         "img": "hero.webp",
         "alt": {
@@ -884,18 +936,18 @@
         },
         "panelBaslik": {
           "tr": "Hızlı Başlayın",
-          "en": "Get Started"
+          "en": "Start Your Shipment"
         },
         "eylemler": [
           {
-            "ikon": "call",
+            "ikon": "request_quote",
             "ad": {
-              "tr": "Telefon ile Teklif Al",
-              "en": "Call for a Quote"
+              "tr": "Teklif Al",
+              "en": "Get a Freight Quote"
             },
             "aciklama": {
-              "tr": "+90 342 221 00 02 — Doğrudan uzman ekibimizle görüşün",
-              "en": "+90 342 221 00 02 — Speak directly with our team"
+              "tr": "Türkiye→ABD gönderiniz için hızlı fiyatlandırma",
+              "en": "Fast pricing for your Turkey-to-USA cargo"
             },
             "url": "iletisim"
           },
@@ -907,7 +959,7 @@
             },
             "aciklama": {
               "tr": "Alım, deniz+hava, gümrük, Florida depo, dağıtım, hukuk",
-              "en": "Pickup, ocean+air, customs, Florida warehouse, distribution, legal"
+              "en": "Pickup, ocean+air, customs, Florida warehouse, delivery, legal"
             },
             "url": "hizmetlerimiz"
           },
@@ -924,16 +976,16 @@
             "url": "florida-10000-m2-depo"
           },
           {
-            "ikon": "info",
+            "ikon": "balance",
             "ad": {
-              "tr": "Hakkımızda",
-              "en": "About IMPEXTUR"
+              "tr": "ABD Hukuk Desteği",
+              "en": "US Legal Support"
             },
             "aciklama": {
-              "tr": "Türkiye–ABD hattında tek elden çalışma modelimiz",
-              "en": "Our single-source Turkey–USA operating model"
+              "tr": "ABD'de firma kurulumu ve ticari hukuk süreçleri",
+              "en": "US business setup and commercial legal support"
             },
-            "url": "hakkimizda"
+            "url": "abd-hukuk-destegi"
           }
         ],
         "sayaclar": [
@@ -976,10 +1028,6 @@
           }
         ],
         "tel": "903422210002",
-        "waMesaj": {
-          "tr": "Merhaba IMPEXTUR, Türkiye'den ABD'ye kargo ve ihracat hizmetleriniz hakkında bilgi almak istiyorum.",
-          "en": "Hello IMPEXTUR, I would like information about your Turkey to USA cargo and export services."
-        },
         "bg": "#0B2545",
         "yazi": "#ffffff",
         "muted": "color-mix(in srgb, #ffffff 82%, #0B2545)",
@@ -992,7 +1040,60 @@
         "vurguYazi": "#0B2545",
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #311D00) 12%, transparent)",
         "bgcolor": "#0B2545",
-        "color": "#ffffff"
+        "color": "#ffffff",
+        "cta1Ad": {
+          "tr": "Teklif Al",
+          "en": "Get a Quote"
+        },
+        "cta1Url": "iletisim",
+        "cta2Ad": {
+          "tr": "Telefon: +90 342 221 00 02",
+          "en": "Phone: +90 342 221 00 02"
+        },
+        "guvenCipleri": [
+          {
+            "ad": {
+              "tr": "Kapıdan Teslim Alım",
+              "en": "Door-to-Door Pickup"
+            },
+            "url": "kapidan-teslim-alim"
+          },
+          {
+            "ad": {
+              "tr": "Deniz & Hava",
+              "en": "Ocean & Air Freight"
+            },
+            "url": "deniz-ve-hava-nakliye"
+          },
+          {
+            "ad": {
+              "tr": "ABD Gümrüğü",
+              "en": "US Customs Clearance"
+            },
+            "url": "abd-gumruk-islemleri"
+          },
+          {
+            "ad": {
+              "tr": "10.000 m² Florida Deposu",
+              "en": "10,000 m² Florida Warehouse"
+            },
+            "url": "florida-10000-m2-depo"
+          },
+          {
+            "ad": {
+              "tr": "ABD Geneli Dağıtım",
+              "en": "Nationwide US Delivery"
+            },
+            "url": "abd-geneli-dagitim"
+          },
+          {
+            "ad": {
+              "tr": "ABD Hukuk Desteği",
+              "en": "US Legal Support"
+            },
+            "url": "abd-hukuk-destegi"
+          }
+        ]
       },
       "data": [],
       "id": "3x72xv",
@@ -1029,12 +1130,12 @@
           "en": "HOW IT WORKS"
         },
         "baslik": {
-          "tr": "Türkiye'den ABD'ye 6 Adımda Kesintisiz İhracat",
-          "en": "Seamless Turkey-to-USA Export in 6 Steps"
+          "tr": "Türkiye'den ABD'ye 6 Adımda Kesintisiz Süreç",
+          "en": "Your Turkey-to-USA Shipment in 6 Clear Steps"
         },
         "metin": {
-          "tr": "Ürünlerinizi Türkiye'de kapınızdan alıyor, ABD'deki alıcıya ulaşana dek tüm lojistik, depolama ve hukuki süreci tek merkezden yönetiyoruz.",
-          "en": "We pick up your cargo at your door in Turkey and manage every freight, customs, warehousing, distribution, and legal step through one team."
+          "tr": "Ürünlerinizi Türkiye'de kapınızdan alıyor, Florida'daki 10.000 m² depomuz üzerinden ABD'nin her noktasına ulaştırana dek tüm süreci tek merkezden yönetiyoruz.",
+          "en": "From pickup at your facility in Turkey through our 10,000 m² Florida warehouse to final US delivery, one dedicated team controls every handoff."
         },
         "adimlar": [
           {
@@ -1180,12 +1281,12 @@
         "stil": "acik",
         "max": "1240px",
         "baslik": {
-          "tr": "Türkiye'den ABD'ye Yükünüzü Birlikte Planlayalım",
-          "en": "Plan Your Turkey-to-USA Shipment Today"
+          "tr": "Amerika'ya gönderiminize bugün başlayın.",
+          "en": "Start your shipment to the USA today."
         },
         "metin": {
-          "tr": "Kapıdan alım, deniz/hava nakliye, ABD gümrük, Florida 10.000 m² depo, LTL/FTL dağıtım ve hukuk desteği için telefonla (+90 342 221 00 02) hemen ulaşın.",
-          "en": "Call us (+90 342 221 00 02) for door-to-door pickup, ocean/air freight, US customs, our 10,000 m² Florida warehouse, LTL/FTL distribution, and US legal support."
+          "tr": "Kapıdan teslim alım, deniz & hava nakliye, ABD gümrük, Florida'da 10.000 m² depo, ABD geneli dağıtım ve hukuk desteği — tek muhatapla hızlı teklif alın.",
+          "en": "Door-to-door pickup, ocean & air freight, US customs, our 10,000 m² Florida warehouse, nationwide delivery, and US legal support — request your quote from one team."
         },
         "ctaAd": {
           "tr": "Teklif Al",
@@ -1194,8 +1295,8 @@
         "ctaUrl": "iletisim",
         "tel": "903422210002",
         "telYazi": {
-          "tr": "Aramızda Görüşelim",
-          "en": "Call Us"
+          "tr": "Telefon: +90 342 221 00 02",
+          "en": "Phone: +90 342 221 00 02"
         },
         "waEtiket": {
           "tr": "",
@@ -1422,6 +1523,83 @@
       "local": "body",
       "index": 21,
       "siteOzel": true
+    },
+    {
+      "id": "ldr4k1",
+      "name": {
+        "tr": "Neden Lider — 4 Farklılaşma Kartı",
+        "en": "Why Leader — 4 Differentiator Cards"
+      },
+      "description": "Anasayfada hizmetlerden önce yer alan 4 kartlık liderlik ve farklılaşma bölümü (impextur siteOzel).",
+      "path": "ozellik-ikon-serit",
+      "local": "body",
+      "category": "ozellik",
+      "subCategory": "lider-kartlar",
+      "version": "1.0.0",
+      "icon": "workspace_premium",
+      "siteOzel": true,
+      "desing": {
+        "max": "1240px",
+        "ust": {
+          "tr": "NEDEN İMPEXTUR?",
+          "en": "WHY IMPEXTUR?"
+        },
+        "baslik": {
+          "tr": "Türkiye–ABD Taşımacılığında Neden Lideriz?",
+          "en": "Why Shippers Trust IMPEXTUR for Turkey-to-USA Freight"
+        },
+        "metin": {
+          "tr": "Tek elden operasyon, kendi ABD depo altyapımız ve hukuki destek gücümüzle ihracatınızı güvenle büyütüyoruz.",
+          "en": "Single-source accountability, our own Florida warehouse, and dedicated US legal support built specifically for the Turkey–USA corridor."
+        }
+      },
+      "data": [
+        {
+          "ikon": "verified_user",
+          "baslik": {
+            "tr": "Tek Muhatap",
+            "en": "Single Point of Contact"
+          },
+          "metin": {
+            "tr": "Kapıdan kapıya tüm süreci tek elden yürütüyoruz — aracı yok, sürpriz yok.",
+            "en": "One dedicated team handles every stage from Turkish pickup to US delivery — no middlemen, no surprises."
+          }
+        },
+        {
+          "ikon": "balance",
+          "baslik": {
+            "tr": "ABD'de Hukuk Desteği",
+            "en": "US Legal Support"
+          },
+          "metin": {
+            "tr": "ABD'de firma kurulumu ve hukuki süreçlerde yanınızdayız.",
+            "en": "Practical legal guidance for US company formation, commercial compliance, and cross-border operations."
+          }
+        },
+        {
+          "ikon": "warehouse",
+          "baslik": {
+            "tr": "Florida'da 10.000 m² Depo",
+            "en": "10,000 m² Florida Warehouse"
+          },
+          "metin": {
+            "tr": "Malınız ABD'ye vardıktan sonra depomuzda, dağıtıma hazır.",
+            "en": "Once your freight clears US customs, it rests in our own Florida facility — staged and ready to dispatch."
+          }
+        },
+        {
+          "ikon": "workspace_premium",
+          "baslik": {
+            "tr": "25+ Yıl Deneyim",
+            "en": "25+ Years of Experience"
+          },
+          "metin": {
+            "tr": "Türkiye-ABD ticaretinin sahadan öğrenilmiş tecrübesi.",
+            "en": "Over 25 years of hands-on trade experience moving commercial cargo between Turkey and the USA."
+          }
+        }
+      ],
+      "index": 22
     }
   ]
 }
