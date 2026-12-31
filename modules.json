@@ -38,7 +38,7 @@
           "tr": "Teklif Al",
           "en": "Get a Quote"
         },
-        "ctaHref": "https://wa.me/905316791014",
+        "ctaHref": "tel:+903422210002",
         "temaDugmesi": "",
         "temaAnahtar": ""
       },
@@ -81,10 +81,10 @@
         {
           "icon": "chat",
           "text": {
-            "tr": "WhatsApp: +90 531 679 10 14",
-            "en": "WhatsApp: +90 531 679 10 14"
+            "tr": "telefon: +90 342 221 00 02",
+            "en": "telefon: +90 342 221 00 02"
           },
-          "url": "https://wa.me/905316791014"
+          "url": "tel:+903422210002"
         },
         {
           "icon": "phone",
@@ -131,7 +131,7 @@
         "externalUrl": "",
         "stil": "",
         "address": "",
-        "phone": "+90 531 679 10 14",
+        "phone": "+90 342 221 00 02",
         "email": "",
         "badgeText": {
           "tr": "Konumumuz",
@@ -182,7 +182,7 @@
             "dimensions": "Ölçüler",
             "dimNote": "Standart üretim referansıdır; proje bazında özelleştirilebilir.",
             "quote": "Teklif Al",
-            "whatsapp": "WhatsApp",
+            "whatsapp": "telefon",
             "prev": "Önceki",
             "next": "Sonraki"
           },
@@ -192,7 +192,7 @@
             "dimensions": "Dimensions",
             "dimNote": "Standard production reference; customizable per project.",
             "quote": "Get Quote",
-            "whatsapp": "WhatsApp",
+            "whatsapp": "telefon",
             "prev": "Previous",
             "next": "Next"
           },
@@ -411,14 +411,14 @@
           "en": "Manage Your US Export End-to-End"
         },
         "description": {
-          "tr": "WhatsApp hattımızdan (+90 531 679 10 14) ekibimize doğrudan ulaşın.",
-          "en": "Reach our team directly on WhatsApp (+90 531 679 10 14)."
+          "tr": "telefon hattımızdan (+90 342 221 00 02) ekibimize doğrudan ulaşın.",
+          "en": "Reach our team directly on telefon (+90 342 221 00 02)."
         },
         "btn1Text": {
-          "tr": "WhatsApp ile Ulaşın",
-          "en": "Message on WhatsApp"
+          "tr": "telefon ile Ulaşın",
+          "en": "Message on telefon"
         },
-        "btn1Url": "https://wa.me/905316791014",
+        "btn1Url": "tel:+903422210002",
         "btn2Text": {
           "tr": "Hizmetlerimiz",
           "en": "Our Services"
@@ -593,18 +593,18 @@
           "en": "Contact IMPEXTUR"
         },
         "description": {
-          "tr": "Türkiye'den ABD'ye kargo ve ihracat süreçleriniz için WhatsApp hattımızdan bize ulaşın.",
-          "en": "Contact us via WhatsApp for your Turkey-to-USA cargo and export operations."
+          "tr": "Türkiye'den ABD'ye kargo ve ihracat süreçleriniz için telefonla bize ulaşın.",
+          "en": "Contact us by phone for your Turkey-to-USA cargo and export operations."
         },
-        "phone": "+90 531 679 10 14",
-        "email": "",
+        "phone": "+90 342 221 00 02",
+        "email": "info@impextur.com",
         "address": {
           "tr": "Türkiye – Florida, ABD",
           "en": "Turkey – Florida, USA"
         },
         "hours": {
-          "tr": "WhatsApp Destek: +90 531 679 10 14",
-          "en": "WhatsApp Support: +90 531 679 10 14"
+          "tr": "Pzt-Cum: 09:00 - 18:00",
+          "en": "Mon-Fri: 09:00 - 18:00"
         },
         "addressTitle": {
           "tr": "Adres",
@@ -614,7 +614,7 @@
           "tr": "Telefon",
           "en": "Phone"
         },
-        "phoneRaw": "905316791014",
+        "phoneRaw": "903422210002",
         "emailTitle": {
           "tr": "E-posta",
           "en": "E-mail"
@@ -851,8 +851,8 @@
         "en": "Logistics Hero — action panel"
       },
       "description": {
-        "tr": "Ziyaretçiyi niyetine göre yönlendiren açılış: başlık + metin + sayaçlar (ülke/hizmet sayısı kategorilerden SAYILIR, sabit değer yalnız desing'den) ve «Ne yapmak istiyorsunuz?» eylem paneli (teklif, hacim hesabı, gönderi takip, WhatsApp — yalnız sitede var olan sayfalar). desing.stil: bolunmus (koyu zemin, 6/6 ızgara, sağda beyaz eylem kartı) | ust-kart (üstte geniş görsel bandı, altında görsele binen beyaz kart; eylemler 2×2). Görsel LCP: fetchpriority=high + boyutlu. 19 Kas 2026 — hanbroscargo kurumsal temaları.",
-        "en": "Intent-led hero: heading, text and counters (country/service counts are COUNTED from categories; fixed values only from desing) plus a «What would you like to do?» action panel (quote, volume calculator, tracking, WhatsApp — only pages that exist). desing.stil: bolunmus (dark ground, 6/6 grid, white action card) | ust-kart (wide image band with an overlapping white card; actions 2×2)."
+        "tr": "Ziyaretçiyi niyetine göre yönlendiren açılış: başlık + metin + sayaçlar (ülke/hizmet sayısı kategorilerden SAYILIR, sabit değer yalnız desing'den) ve «Ne yapmak istiyorsunuz?» eylem paneli (teklif, hacim hesabı, gönderi takip, telefon — yalnız sitede var olan sayfalar). desing.stil: bolunmus (koyu zemin, 6/6 ızgara, sağda beyaz eylem kartı) | ust-kart (üstte geniş görsel bandı, altında görsele binen beyaz kart; eylemler 2×2). Görsel LCP: fetchpriority=high + boyutlu. 19 Kas 2026 — hanbroscargo kurumsal temaları.",
+        "en": "Intent-led hero: heading, text and counters (country/service counts are COUNTED from categories; fixed values only from desing) plus a «What would you like to do?» action panel (quote, volume calculator, tracking, telefon — only pages that exist). desing.stil: bolunmus (dark ground, 6/6 grid, white action card) | ust-kart (wide image band with an overlapping white card; actions 2×2)."
       },
       "version": "1.0.0",
       "icon": "dashboard_customize",
@@ -893,16 +893,16 @@
         },
         "eylemler": [
           {
-            "ikon": "chat",
+            "ikon": "call",
             "ad": {
-              "tr": "WhatsApp ile Teklif Al",
-              "en": "Get a Quote on WhatsApp"
+              "tr": "Telefon ile Teklif Al",
+              "en": "Call for a Quote"
             },
             "aciklama": {
-              "tr": "+90 531 679 10 14 — Doğrudan uzman ekibimizle görüşün",
-              "en": "+90 531 679 10 14 — Speak directly with our team"
+              "tr": "+90 342 221 00 02 — Doğrudan uzman ekibimizle görüşün",
+              "en": "+90 342 221 00 02 — Speak directly with our team"
             },
-            "url": "wa"
+            "url": "iletisim"
           },
           {
             "ikon": "local_shipping",
@@ -980,7 +980,7 @@
             }
           }
         ],
-        "tel": "905316791014",
+        "tel": "903422210002",
         "waMesaj": {
           "tr": "Merhaba IMPEXTUR, Türkiye'den ABD'ye kargo ve ihracat hizmetleriniz hakkında bilgi almak istiyorum.",
           "en": "Hello IMPEXTUR, I would like information about your Turkey to USA cargo and export services."
@@ -1164,12 +1164,12 @@
     },
     {
       "name": {
-        "tr": "Lojistik — teklif + WhatsApp çağrı bandı",
-        "en": "Logistics — quote + WhatsApp call band"
+        "tr": "Lojistik — teklif + telefon çağrı bandı",
+        "en": "Logistics — quote + telefon call band"
       },
       "description": {
-        "tr": "Sayfa arasında dönüşüm bandı: başlık + kısa metin + «Teklif al» (iç sayfa, yalnız varsa), WhatsApp (desing.tel, isteğe bağlı hazır mesaj) ve telefon. desing.stil: vurgu (lime zemin, koyu yazı, eğik kesimli kenar) | koyu (koyu zemin, ızgara deseni) | acik (açık yüzey, ince çerçeveli kutu). 19 Kas 2026 — hanbroscargo kurumsal temaları.",
-        "en": "Conversion band: heading, short text, «Get a quote» (internal, only if it exists), WhatsApp (desing.tel, optional message) and phone. desing.stil: vurgu (lime ground, slanted edge) | koyu (dark ground, grid pattern) | acik (light boxed)."
+        "tr": "Sayfa arasında dönüşüm bandı: başlık + kısa metin + «Teklif al» (iç sayfa, yalnız varsa), telefon (desing.tel, isteğe bağlı hazır mesaj) ve telefon. desing.stil: vurgu (lime zemin, koyu yazı, eğik kesimli kenar) | koyu (koyu zemin, ızgara deseni) | acik (açık yüzey, ince çerçeveli kutu). 19 Kas 2026 — hanbroscargo kurumsal temaları.",
+        "en": "Conversion band: heading, short text, «Get a quote» (internal, only if it exists), telefon (desing.tel, optional message) and phone. desing.stil: vurgu (lime ground, slanted edge) | koyu (dark ground, grid pattern) | acik (light boxed)."
       },
       "version": "1.0.0",
       "icon": "campaign",
@@ -1190,19 +1190,19 @@
           "en": "Plan Your Turkey-to-USA Shipment Today"
         },
         "metin": {
-          "tr": "Kapıdan alım, deniz/hava nakliye, ABD gümrük, Florida 10.000 m² depo, LTL/FTL dağıtım ve hukuk desteği için WhatsApp üzerinden hemen ulaşın.",
-          "en": "Message us on WhatsApp for door-to-door pickup, ocean/air freight, US customs, our 10,000 m² Florida warehouse, LTL/FTL distribution, and US legal support."
+          "tr": "Kapıdan alım, deniz/hava nakliye, ABD gümrük, Florida 10.000 m² depo, LTL/FTL dağıtım ve hukuk desteği için telefonla hemen ulaşın.",
+          "en": "Call us for door-to-door pickup, ocean/air freight, US customs, our 10,000 m² Florida warehouse, LTL/FTL distribution, and US legal support."
         },
         "ctaAd": {
           "tr": "İletişim Sayfası",
           "en": "Contact Page"
         },
         "ctaUrl": "iletisim",
-        "tel": "905316791014",
-        "telYazi": "+90 531 679 10 14",
+        "tel": "903422210002",
+        "telYazi": "+90 342 221 00 02",
         "waEtiket": {
-          "tr": "WhatsApp'tan Yazın",
-          "en": "Chat on WhatsApp"
+          "tr": "",
+          "en": ""
         },
         "waMesaj": {
           "tr": "Merhaba IMPEXTUR, ABD'ye kargo ve ihracat hizmetleriniz için teklif almak istiyorum.",
@@ -1226,37 +1226,6 @@
       "local": "body",
       "index": 18,
       "siteOzel": true
-    },
-    {
-      "name": "WhatsApp Yuvarlak — yalnız ikon",
-      "description": "Köşede 56 px yuvarlak WhatsApp düğmesi; yazı etiketi olmadığından içeriği örtmez, çerez bandı açıkken yukarı çıkar, RTL'de karşı kenara geçer.",
-      "version": "1.0.0",
-      "icon": "web",
-      "category": "contact",
-      "subCategory": "floating-icon",
-      "tags": [
-        "whatsapp",
-        "floating",
-        "rtl"
-      ],
-      "desing": {
-        "number": "905316791014",
-        "name": "WhatsApp",
-        "zemin": "#0B6B4F",
-        "yazi": "#FFFFFF",
-        "golge": "var(--mx-site-text, #111318)"
-      },
-      "data": [],
-      "veri": {
-        "statik": true,
-        "dinamik": false,
-        "kaynak": "desing/data",
-        "alanlar": {}
-      },
-      "id": "1u9fte",
-      "path": "whatsapp-yuvarlak",
-      "local": "footer",
-      "index": 19
     },
     {
       "name": "Özellik İkon Şeridi — çizgilerle bölünmüş yatay güven şeridi",

@@ -32,7 +32,7 @@
   "sektor": "lojistik",
   "firma": {
     "unvan": "IMPEXTUR",
-    "telefon": "+90 531 679 10 14",
+    "telefon": "+90 342 221 00 02",
     "site": "https://impextur.ajansmobil.com"
   },
   "siteType": "kurumsal",
@@ -53,8 +53,8 @@
     "--mx-ease": "cubic-bezier(.2,.8,.2,1.2)"
   },
   "temaTanim": "lojistik-rota",
-  "phone": "+90 531 679 10 14",
+  "phone": "+90 342 221 00 02",
   "social": {
-    "whatsapp": "https://wa.me/905316791014"
+    "whatsapp": "tel:+903422210002"
   }
 }
