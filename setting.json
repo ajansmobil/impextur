@@ -44,17 +44,16 @@
   "colorScheme": "auto",
   "theme_color": "#986B00",
   "cssTokens": {
-    "--mx-radius-sm": "0px",
-    "--mx-radius-md": "2px",
-    "--mx-radius-lg": "2px",
-    "--mx-radius-xl": "4px",
-    "--mx-shadow-md": "none",
-    "--mx-dur": "420ms",
-    "--mx-ease": "cubic-bezier(.2,.8,.2,1.2)"
+    "--mx-radius-sm": "4px",
+    "--mx-radius-md": "6px",
+    "--mx-radius-lg": "8px",
+    "--mx-radius-xl": "12px",
+    "--mx-shadow-md": "0 8px 24px rgba(11, 37, 69, 0.08)",
+    "--mx-dur": "220ms",
+    "--mx-ease": "cubic-bezier(0.22, 1, 0.36, 1)"
   },
   "temaTanim": "lojistik-rota",
   "phone": "+90 342 221 00 02",
-  "social": {
-    "whatsapp": "tel:+903422210002"
-  }
+  "email": "info@impextur.com",
+  "social": {}
 }

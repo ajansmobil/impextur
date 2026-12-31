@@ -38,7 +38,7 @@
           "tr": "Teklif Al",
           "en": "Get a Quote"
         },
-        "ctaHref": "tel:+903422210002",
+        "ctaHref": "iletisim",
         "temaDugmesi": "",
         "temaAnahtar": ""
       },
@@ -74,18 +74,10 @@
           "en": "Direct Contact"
         },
         "margin": "30px 0px 30px 0px",
-        "stil": "",
+        "stil": "koyu-panel",
         "linkcolor": "var(--mx-site-primary, #0B2545)"
       },
       "data": [
-        {
-          "icon": "chat",
-          "text": {
-            "tr": "telefon: +90 342 221 00 02",
-            "en": "telefon: +90 342 221 00 02"
-          },
-          "url": "tel:+903422210002"
-        },
         {
           "icon": "phone",
           "text": {
@@ -182,27 +174,27 @@
             "dimensions": "Ölçüler",
             "dimNote": "Standart üretim referansıdır; proje bazında özelleştirilebilir.",
             "quote": "Teklif Al",
-            "whatsapp": "telefon",
+            "phone": "Telefon",
             "prev": "Önceki",
             "next": "Sonraki"
           },
           "en": {
             "home": "Home",
-            "products": "Products",
+            "products": "Services",
             "dimensions": "Dimensions",
             "dimNote": "Standard production reference; customizable per project.",
-            "quote": "Get Quote",
-            "whatsapp": "telefon",
+            "quote": "Get a Quote",
+            "phone": "Call Us",
             "prev": "Previous",
             "next": "Next"
           },
           "ar": {
             "home": "الرئيسية",
-            "products": "المنتجات",
+            "products": "الخدمات",
             "dimensions": "الأبعاد",
             "dimNote": "مرجع إنتاج قياسي؛ قابل للتخصيص حسب المشروع.",
             "quote": "عرض سعر",
-            "whatsapp": "واتساب",
+            "phone": "هاتف",
             "prev": "السابق",
             "next": "التالي"
           }
@@ -235,9 +227,11 @@
         "imgwidth": "250px",
         "stil": "",
         "showlang": true,
-        "showsocial": true,
+        "showsocial": false,
         "social": [],
-        "langcolor": "",
+        "langcolor": "#FFFFFF",
+        "phone": "+90 342 221 00 02",
+        "email": "info@impextur.com",
         "cerezTercih": true
       },
       "data": [],
@@ -349,16 +343,25 @@
         "numbercolor": "#CB9C48",
         "labelcolor": "#F1F5F9",
         "stil": "",
-        "iconsize": "48px",
-        "iconbox": "80px"
+        "iconsize": "26px",
+        "iconbox": "52px"
       },
       "data": [
+        {
+          "number": 25,
+          "suffix": "+",
+          "label": {
+            "tr": "Yıllık Ticaret Deneyimi",
+            "en": "Years of Trade Experience"
+          },
+          "icon": "workspace_premium"
+        },
         {
           "number": 10000,
           "suffix": " m²",
           "label": {
-            "tr": "Florida'da Depo Alanı",
-            "en": "Warehouse Space in Florida"
+            "tr": "ABD'de Depo Alanı",
+            "en": "Warehouse Space in USA"
           },
           "icon": "warehouse"
         },
@@ -366,8 +369,8 @@
           "number": 6,
           "suffix": "",
           "label": {
-            "tr": "Tek Elden Entegre Hizmet",
-            "en": "Integrated End-to-End Services"
+            "tr": "Entegre Hizmet",
+            "en": "Integrated Services"
           },
           "icon": "hub"
         },
@@ -375,19 +378,10 @@
           "number": 2,
           "suffix": "",
           "label": {
-            "tr": "Taşıma Modu: Deniz & Hava",
-            "en": "Freight Modes: Ocean & Air"
+            "tr": "Deniz & Hava Hattı",
+            "en": "Ocean & Air Freight"
           },
           "icon": "flight_takeoff"
-        },
-        {
-          "number": 1,
-          "suffix": "",
-          "label": {
-            "tr": "Tek Muhatap, Uçtan Uca Süreç",
-            "en": "Single Point of Contact"
-          },
-          "icon": "verified"
         }
       ],
       "index": 8,
@@ -404,19 +398,19 @@
       "desing": {
         "max": "1240px",
         "gradient": "linear-gradient(135deg, #0B2545 0%, #0B2545 100%)",
-        "btnbg": "#0B6B4F",
-        "btncolor": "#ffffff",
+        "btnbg": "#CB9C48",
+        "btncolor": "#0B2545",
         "title": {
           "tr": "ABD İhracat Sürecinizi Tek Elden Yönetin",
           "en": "Manage Your US Export End-to-End"
         },
         "description": {
-          "tr": "telefon hattımızdan (+90 342 221 00 02) ekibimize doğrudan ulaşın.",
-          "en": "Reach our team directly on telefon (+90 342 221 00 02)."
+          "tr": "Telefon hattımızdan (+90 342 221 00 02) ekibimize doğrudan ulaşın.",
+          "en": "Reach our team directly by phone (+90 342 221 00 02)."
         },
         "btn1Text": {
-          "tr": "telefon ile Ulaşın",
-          "en": "Message on telefon"
+          "tr": "Telefon ile Ulaşın",
+          "en": "Call Us"
         },
         "btn1Url": "tel:+903422210002",
         "btn2Text": {
@@ -534,7 +528,7 @@
         "page": "hizmetler",
         "size": 3,
         "category": "",
-        "aspect-ratio": "16 / 10",
+        "aspect-ratio": "16 / 9",
         "linkText": {
           "tr": "Detayları İncele",
           "en": "View Details"
@@ -599,8 +593,8 @@
         "phone": "+90 342 221 00 02",
         "email": "info@impextur.com",
         "address": {
-          "tr": "Türkiye – Florida, ABD",
-          "en": "Turkey – Florida, USA"
+          "tr": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep",
+          "en": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep, Turkey"
         },
         "hours": {
           "tr": "Pzt-Cum: 09:00 - 18:00",
@@ -614,7 +608,7 @@
           "tr": "Telefon",
           "en": "Phone"
         },
-        "phoneRaw": "903422210002",
+        "phoneRaw": "+903422210002",
         "emailTitle": {
           "tr": "E-posta",
           "en": "E-mail"
@@ -640,8 +634,8 @@
           "en": "Select a Service"
         },
         "services": {
-          "tr": "alim|Kapıdan Teslim Alım|nakliye|Deniz & Hava Nakliye (Florida)|gumruk|ABD Gümrük İşlemleri|depo|Florida 10.000 m² Depo|dagitim|ABD Geneli Dağıtım (LTL/FTL)|hukuk|ABD Hukuk Desteği",
-          "en": "pickup|Door-to-Door Pickup|freight|Ocean & Air Freight (Florida)|customs|US Customs Clearance|warehouse|10,000 m² Florida Warehouse|distribution|Nationwide USA Distribution (LTL/FTL)|legal|US Legal Support"
+          "tr": "alim|Kapıdan Teslim Alım|nakliye|Deniz & Hava Nakliye (Florida)|gumruk|ABD Gümrük İşlemleri|depo|Florida 10.000 m² Depo|dagitim|ABD Geneli Dağıtım (LTL/FTL)|hukuk|ABD Hukuk Desteği|ithalat|İthalat|transit|Transit Ticaret|danismanlik|Dış Ticaret Danışmanlığı",
+          "en": "pickup|Door-to-Door Pickup|freight|Ocean & Air Freight (Florida)|customs|US Customs Clearance|warehouse|10,000 m² Florida Warehouse|distribution|Nationwide USA Distribution (LTL/FTL)|legal|US Legal Support|import|Import|transit|Transit Trade|consulting|Trade Consulting"
         },
         "messagePlaceholder": {
           "tr": "Mesajınız...",
@@ -654,7 +648,7 @@
         }
       },
       "category": "contact",
-      "description": "Modern iletişim formu modülü. Gradient ikon kartları, profesyonel form tasarımı ve hover efektleri.",
+      "description": "Modern iletişim formu modülü. Rota kurumsal paleti, iletişim kartları ve mailto fallback form.",
       "version": "1.0.0",
       "icon": "contact_mail",
       "veri": {
@@ -666,7 +660,8 @@
       "path": "contact-6",
       "local": "body",
       "data": [],
-      "index": 14
+      "index": 14,
+      "siteOzel": true
     },
     {
       "name": {
@@ -907,8 +902,8 @@
           {
             "ikon": "local_shipping",
             "ad": {
-              "tr": "6 Entegre Hizmetimiz",
-              "en": "Our 6 Integrated Services"
+              "tr": "6 Entegre Hizmet",
+              "en": "6 Integrated Services"
             },
             "aciklama": {
               "tr": "Alım, deniz+hava, gümrük, Florida depo, dağıtım, hukuk",
@@ -944,12 +939,22 @@
         "sayaclar": [
           {
             "deger": {
+              "tr": "25+ Yıl",
+              "en": "25+ Years"
+            },
+            "etiket": {
+              "tr": "Ticaret Deneyimi",
+              "en": "Trade Experience"
+            }
+          },
+          {
+            "deger": {
               "tr": "10.000 m²",
               "en": "10,000 m²"
             },
             "etiket": {
-              "tr": "Florida Depo Alanı",
-              "en": "Florida Warehouse"
+              "tr": "ABD'de Depo",
+              "en": "USA Warehouse"
             }
           },
           {
@@ -966,17 +971,7 @@
             },
             "etiket": {
               "tr": "Florida Odaklı Hat",
-              "en": "Florida-Focused Freight"
-            }
-          },
-          {
-            "deger": {
-              "tr": "LTL & FTL",
-              "en": "LTL & FTL"
-            },
-            "etiket": {
-              "tr": "ABD Geneli Dağıtım",
-              "en": "Nationwide USA Delivery"
+              "en": "Florida Freight Hub"
             }
           }
         ],
@@ -1027,7 +1022,7 @@
         "nakliyat"
       ],
       "desing": {
-        "stil": "yatay",
+        "stil": "dikey",
         "max": "1240px",
         "ust": {
           "tr": "NASIL ÇALIŞIYORUZ?",
@@ -1178,35 +1173,37 @@
       "tags": [
         "cta",
         "teklif",
-        "whatsapp",
         "telefon",
         "lojistik"
       ],
       "desing": {
-        "stil": "koyu",
+        "stil": "acik",
         "max": "1240px",
         "baslik": {
           "tr": "Türkiye'den ABD'ye Yükünüzü Birlikte Planlayalım",
           "en": "Plan Your Turkey-to-USA Shipment Today"
         },
         "metin": {
-          "tr": "Kapıdan alım, deniz/hava nakliye, ABD gümrük, Florida 10.000 m² depo, LTL/FTL dağıtım ve hukuk desteği için telefonla hemen ulaşın.",
-          "en": "Call us for door-to-door pickup, ocean/air freight, US customs, our 10,000 m² Florida warehouse, LTL/FTL distribution, and US legal support."
+          "tr": "Kapıdan alım, deniz/hava nakliye, ABD gümrük, Florida 10.000 m² depo, LTL/FTL dağıtım ve hukuk desteği için telefonla (+90 342 221 00 02) hemen ulaşın.",
+          "en": "Call us (+90 342 221 00 02) for door-to-door pickup, ocean/air freight, US customs, our 10,000 m² Florida warehouse, LTL/FTL distribution, and US legal support."
         },
         "ctaAd": {
-          "tr": "İletişim Sayfası",
-          "en": "Contact Page"
+          "tr": "Teklif Al",
+          "en": "Get a Quote"
         },
         "ctaUrl": "iletisim",
         "tel": "903422210002",
-        "telYazi": "+90 342 221 00 02",
+        "telYazi": {
+          "tr": "Aramızda Görüşelim",
+          "en": "Call Us"
+        },
         "waEtiket": {
           "tr": "",
           "en": ""
         },
         "waMesaj": {
-          "tr": "Merhaba IMPEXTUR, ABD'ye kargo ve ihracat hizmetleriniz için teklif almak istiyorum.",
-          "en": "Hello IMPEXTUR, I would like a quote for shipping and export services to the USA."
+          "tr": "",
+          "en": ""
         },
         "vurguBg": "#CB9C48",
         "vurguYazi": "#0B2545",
@@ -1352,16 +1349,24 @@
         "max": "1240px",
         "stil": "izgara",
         "speed": 32,
-        "logoH": "54px",
+        "logoH": "44px",
         "grayscale": false,
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "textcolor": "var(--mx-site-text, #1b1b1b)",
-        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 70%, var(--mx-site-bg, #ffffff))",
-        "surface": "var(--mx-site-surface, #f6f6f4)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "radius": "14px",
+        "bgcolor": "var(--mx-site-surface, #FFFFFF)",
+        "textcolor": "var(--mx-site-text, #311D00)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #311D00) 70%, var(--mx-site-bg, #FEF7EE))",
+        "surface": "var(--mx-site-surface-2, #F4EBE0)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #311D00) 14%, transparent)",
+        "accent": "#0B2545",
+        "radius": "8px",
         "showTitle": true,
+        "trustBadge1": {
+          "tr": "25 Yıllık Ticaret Deneyimi",
+          "en": "25 Years of Trade Experience"
+        },
+        "trustBadge2": {
+          "tr": "ABD'de 10.000 m² Depo",
+          "en": "10,000 m² Warehouse in the USA"
+        },
         "title": {
           "tr": "Müşterilerimiz",
           "en": "Our Clients"
@@ -1415,7 +1420,8 @@
       "id": "w48skm",
       "path": "logo-bandi",
       "local": "body",
-      "index": 21
+      "index": 21,
+      "siteOzel": true
     }
   ]
 }
