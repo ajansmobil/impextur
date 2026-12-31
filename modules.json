@@ -22,12 +22,12 @@
           "tr": "Menüyü kapat",
           "en": "Close menu"
         },
-        "logobg": "transparent",
+        "logobg": "#ffffff",
         "logoborder": "none",
-        "logoradius": "0",
-        "logopad": "0",
-        "logopadmobil": "0",
-        "logomaxh": "100px",
+        "logoradius": "6px",
+        "logopad": "6px 12px",
+        "logopadmobil": "4px 8px",
+        "logomaxh": "54px",
         "logoimg": "",
         "tekSatir": "",
         "langcolor": "currentColor",
@@ -88,10 +88,26 @@
         {
           "icon": "phone",
           "text": {
-            "tr": "Telefon: +90 531 679 10 14",
-            "en": "Phone: +90 531 679 10 14"
+            "tr": "Telefon: +90 342 221 00 02",
+            "en": "Phone: +90 342 221 00 02"
           },
-          "url": "tel:+905316791014"
+          "url": "tel:+903422210002"
+        },
+        {
+          "icon": "email",
+          "text": {
+            "tr": "E-posta: info@impextur.com",
+            "en": "Email: info@impextur.com"
+          },
+          "url": "mailto:info@impextur.com"
+        },
+        {
+          "icon": "location_on",
+          "text": {
+            "tr": "Adres: İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep",
+            "en": "Address: İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep, Turkey"
+          },
+          "url": "https://maps.google.com/?q=%C4%B0ncilip%C4%B1nar+Mah.+%C5%9Eehit+Yusuf+Erin+Cad.+%C3%87ay%C4%B1rl%C4%B1+%C4%B0%C5%9F+Mrk.+B+Blok+Kat%3A6+No%3A22+Gaziantep"
         }
       ],
       "version": "1.0.0",
@@ -1232,6 +1248,196 @@
       "path": "whatsapp-yuvarlak",
       "local": "footer",
       "index": 19
+    },
+    {
+      "name": "Özellik İkon Şeridi — çizgilerle bölünmüş yatay güven şeridi",
+      "description": "Özellikler tek yatay şeritte: her biri ikon dairesi, kısa başlık ve tek satır açıklama; aralarını ince dikey çizgiler böler. Kompakt, sayfa arasında güven bandı. Kart ya da görsel yok; özellikler tek satırlık yoğun bir bant (güven/avantaj şeridi) olarak okunur. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "view_week",
+      "category": "ozellik",
+      "subCategory": "icon-strip",
+      "tags": [
+        "ozellik",
+        "strip",
+        "compact",
+        "trust",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1240px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "DIŞ TİCARET",
+          "en": "FOREIGN TRADE"
+        },
+        "baslik": {
+          "tr": "Diğer Hizmetler",
+          "en": "Other Services"
+        },
+        "metin": {
+          "tr": "25 yıllık dış ticaret tecrübemizle Türkiye–ABD hattı dışındaki ithalat, transit ticaret ve kurumsal danışmanlık ihtiyaçlarınızda da yanınızdayız.",
+          "en": "Backed by 25 years of foreign trade experience, we also support your import, transit trade, and corporate trade consulting needs."
+        },
+        "img": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "inventory_2",
+          "baslik": {
+            "tr": "İthalat",
+            "en": "Import"
+          },
+          "metin": {
+            "tr": "Yurt dışından ithalat yaparak ülkemizdeki gelişime ayak uydurmak, iş ve ticaret alanını büyütme desteği.",
+            "en": "Supporting your business growth and commercial expansion through direct import operations from abroad."
+          }
+        },
+        {
+          "ikon": "sync_alt",
+          "baslik": {
+            "tr": "Transit Ticaret",
+            "en": "Transit Trade"
+          },
+          "metin": {
+            "tr": "Bir ülkeden alınıp başka ülkeye satılan malların taşınması sürecinde aradaki tüm lojistik adımların yönetimi.",
+            "en": "Management of all intermediate logistics steps for goods purchased in one country and sold to another."
+          }
+        },
+        {
+          "ikon": "support_agent",
+          "baslik": {
+            "tr": "Danışmanlık",
+            "en": "Trade Consulting"
+          },
+          "metin": {
+            "tr": "Ürünü olsun ya da olmasın tüm firmalara profesyonel kurumsal dış ticaret danışmanlığı; etkin ithalat ve ihracat yapılmasını sağlama.",
+            "en": "Professional corporate foreign trade consulting for companies with or without existing products, enabling effective import and export."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "baslik": "özellik adı — dil sözlüğü (zorunlu)",
+          "metin": "açıklama — dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde; ana görsel yoksa ilk görsel)",
+          "alt": "görsel alt metni — dil sözlüğü",
+          "url": "bağlantı",
+          "linkMetin": "bağlantı yazısı (yoksa eski `ctaLabel`, o da yoksa «Devamını oku»)"
+        }
+      },
+      "id": "ck0ktm",
+      "path": "ozellik-ikon-serit",
+      "local": "body",
+      "index": 20
+    },
+    {
+      "name": {
+        "tr": "Referans Logo Bandı",
+        "en": "Client Logo Strip",
+        "ar": "شريط شعارات العملاء"
+      },
+      "description": {
+        "tr": "Referans/partner logoları: gri tonlu, sonsuz yatay kayan bant (CSS keyframes, iki kopya; hover'da durur ve renklenir; reduced-motion'da statik ızgara). İsteğe bağlı başlık satırı. Görseli olmayan satırda metin rozeti. Üç varyant (desing.stil): kayan · izgara · cerceveli-kartlar. data[] = {name, img, url}. Üç dil, RTL, koyu mod token'larla.",
+        "en": "Client/partner logos: greyscale, infinite horizontal marquee (CSS keyframes, two copies; pauses and colors on hover; static grid under reduced-motion). Optional heading row. Rows without an image get a text badge. Three variants (desing.stil): kayan · izgara · cerceveli-kartlar. data[] = {name, img, url}. Three languages, RTL, dark mode via tokens.",
+        "ar": "شعارات العملاء/الشركاء: رمادية، شريط أفقي لا نهائي (CSS، نسختان؛ يتوقف ويتلوّن عند التمرير؛ شبكة ثابتة عند تقليل الحركة). صف عنوان اختياري. ثلاثة أنماط، ثلاث لغات، RTL، وضع داكن."
+      },
+      "version": "1.0.0",
+      "icon": "handshake",
+      "category": "referans",
+      "tags": [
+        "referans",
+        "logo",
+        "partner",
+        "marquee",
+        "clients",
+        "ar"
+      ],
+      "desing": {
+        "max": "1240px",
+        "stil": "izgara",
+        "speed": 32,
+        "logoH": "54px",
+        "grayscale": false,
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 70%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "radius": "14px",
+        "showTitle": true,
+        "title": {
+          "tr": "Müşterilerimiz",
+          "en": "Our Clients"
+        },
+        "description": {
+          "tr": "",
+          "en": ""
+        },
+        "listLabel": {
+          "tr": "Müşterilerimiz",
+          "en": "Our Clients"
+        }
+      },
+      "data": [
+        {
+          "name": "Ülker",
+          "img": "/img/musterilar/ulker-logo.png",
+          "url": ""
+        },
+        {
+          "name": "Unilever",
+          "img": "/img/musterilar/unilever-logo.png",
+          "url": ""
+        },
+        {
+          "name": "Safir Cam",
+          "img": "/img/musterilar/safircam-logo.png",
+          "url": ""
+        },
+        {
+          "name": "Antepsan",
+          "img": "/img/musterilar/antepsan.png",
+          "url": ""
+        },
+        {
+          "name": "Ağaçevi Mobilya",
+          "img": "/img/musterilar/agacevi-mobilya.png",
+          "url": ""
+        },
+        {
+          "name": "Akdeniz Tencere",
+          "img": "/img/musterilar/akdeniz-tencere.png",
+          "url": ""
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "w48skm",
+      "path": "logo-bandi",
+      "local": "body",
+      "index": 21
     }
   ]
 }

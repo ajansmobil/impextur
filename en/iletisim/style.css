@@ -192,11 +192,11 @@
 
   
   .h0000body > a {
-    background: transparent;
+    background: #ffffff;
     border: none;
-    border-radius: 0;
-    padding: 0;
-    box-shadow: 0 6px 18px color-mix(in srgb, transparent 28%, transparent);
+    border-radius: 6px;
+    padding: 6px 12px;
+    box-shadow: 0 6px 18px color-mix(in srgb, #ffffff 28%, transparent);
   }
 
   
@@ -529,7 +529,7 @@
   
   @media screen and (min-width: 1025px) {
     .h0000bodylogo {
-      max-height: 100px;
+      max-height: 54px;
       max-width: 100%;
     }
 
@@ -676,7 +676,7 @@
     }
 
     .h0000body > a {
-      padding: 0;
+      padding: 4px 8px;
     }
 
     .h0000bodylogo[src*=".svg"] {
