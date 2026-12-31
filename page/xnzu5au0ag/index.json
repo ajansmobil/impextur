@@ -1,0 +1,41 @@
+{
+  "name": {
+    "tr": "İletişim",
+    "en": "Contact"
+  },
+  "status": "play",
+  "category": "",
+  "id": "xnzu5au0ag",
+  "url": "",
+  "path": "iletisim",
+  "index": 6,
+  "icon": "home",
+  "desing": {
+    "header": [],
+    "body": [
+      "nehw02",
+      "fhxr98",
+      "pg8557"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "IMPEXTUR ile WhatsApp (+90 531 679 10 14) üzerinden doğrudan iletişime geçin.",
+    "en": "Contact IMPEXTUR directly via WhatsApp (+90 531 679 10 14)."
+  },
+  "spot": {
+    "tr": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "İletişim — IMPEXTUR",
+    "en": "Contact — IMPEXTUR"
+  },
+  "keyword": {
+    "tr": "IMPEXTUR iletişim, WhatsApp teklif, Türkiye ABD kargo iletişim",
+    "en": "IMPEXTUR contact, WhatsApp quote, Turkey USA cargo contact"
+  },
+  "update": "2026-12-31T10:18:09.797Z",
+  "date": "2026-05-19"
+}

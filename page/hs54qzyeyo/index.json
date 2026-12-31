@@ -1,0 +1,39 @@
+{
+  "name": {
+    "tr": "Ürünler",
+    "en": "Products"
+  },
+  "status": "pause",
+  "category": "",
+  "id": "hs54qzyeyo",
+  "url": "",
+  "path": "urunler",
+  "index": 5,
+  "icon": "home",
+  "desing": {
+    "header": [],
+    "body": [
+      "t1plpr"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "IMPEXTUR — Ürünler",
+    "en": "IMPEXTUR — Products"
+  },
+  "spot": {
+    "tr": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Ürünler"
+  },
+  "keyword": {
+    "tr": "IMPEXTUR, Ürünler",
+    "en": "IMPEXTUR, Products"
+  },
+  "text": {},
+  "update": "2026-12-31T10:18:09.806Z",
+  "date": "2026-05-19"
+}

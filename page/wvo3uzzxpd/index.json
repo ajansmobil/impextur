@@ -1,0 +1,33 @@
+{
+  "id": "wvo3uzzxpd",
+  "name": {
+    "tr": "Kalite ve Yönetim Sistemi Politikaları"
+  },
+  "description": {
+    "tr": "Yurtiçi'nde yönetim sistemi politikaları (iş sürekliliği, kalite, şikâyet, İSG, bilgi güvenliği), Horoz'da sertifikalar ve politikalar, Aras'ta Kalite…"
+  },
+  "keyword": {
+    "tr": "Kalite ve Yönetim Sistemi Politikaları"
+  },
+  "path": "politikalar",
+  "icon": "article",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "nehw02"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {
+    "tr": "<article class=\"wm-metin wm-iskelet\"><h2>Kalite ve Yönetim Sistemi Politikaları</h2><p class=\"lead\">Yurtiçi'nde yönetim sistemi politikaları (iş sürekliliği, kalite, şikâyet, İSG, bilgi güvenliği), Horoz'da sertifikalar ve politikalar, Aras'ta Kalite Yönetim Sistemi ve uyum politikaları var. Üç Türk sitesi: Z.</p><aside class=\"vurgu-kutusu\"><strong>Taslak sayfa.</strong> Bu sayfa webmaker tarafından iskelet olarak açılmıştır ve yayında değildir. Aşağıdaki başlıklar firmanızın gerçek bilgileriyle doldurulup gözden geçirildikten sonra yayına alınır; örnek ya da tahmini bilgi yazılmaz.</aside><h3>Bu sayfada yer alacak bilgiler</h3><ul><li>Kalite</li><li>İSG</li><li>Bilgi güvenliği</li><li>Iş sürekliliği</li><li>Şikâyet yönetimi politikaları</li><li>ISO sertifikaları.</li></ul><h3>Hazırlarken dikkat edilecekler</h3><p>Her başlığın altına kısa ve anlaşılır paragraflar yazın; teknik terimleri ilk geçtikleri yerde açıklayın. Ziyaretçinin bir sonraki adımı (iletişim, başvuru, teklif, randevu) sayfanın sonunda açıkça belirtilmelidir.</p><p>Rakam, tarih, belge ya da referans bilgisi yalnızca doğrulanabilir bir kaynağa dayanıyorsa yazılmalıdır. Görsel kullanılacaksa gerçek fotoğraflar tercih edilmeli, temsili görseller açıkça «temsilidir» ibaresiyle işaretlenmelidir.</p><p>Metin hazır olduğunda sayfa yönetim panelinden ya da webmaker sayfa yama ucuyla güncellenir ve durumu yayına alınır.</p></article>"
+  },
+  "title": {
+    "tr": "Kalite ve Yönetim Sistemi Politikaları"
+  },
+  "date": "2026-12-31T10:14:16.253Z",
+  "update": "2026-12-31T10:14:16.260Z"
+}

@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "name": {
+        "tr": "Sayfalar",
+        "en": "Pages"
+      },
+      "path": "page",
+      "desc": [],
+      "data": [],
+      "index": 0,
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "modulestatus": {
+        "page": true,
+        "bgimg": true,
+        "detail": true,
+        "body": true
+      }
+    },
+    {
+      "name": {
+        "tr": "Kurumsal",
+        "en": "Corporate"
+      },
+      "path": "kurumsal",
+      "desc": [],
+      "data": [],
+      "index": 2,
+      "desing": {
+        "header": [],
+        "body": [
+          "tp5jo4"
+        ],
+        "footer": []
+      },
+      "modulestatus": {
+        "page": true,
+        "bgimg": true,
+        "detail": true,
+        "body": true
+      }
+    },
+    {
+      "name": {
+        "tr": "Hizmetler",
+        "en": "Services"
+      },
+      "path": "hizmetler",
+      "desc": [],
+      "data": [],
+      "index": 3,
+      "desing": {
+        "header": [],
+        "body": [
+          "tp5jo4",
+          "pg8557"
+        ],
+        "footer": []
+      },
+      "modulestatus": {
+        "page": true,
+        "body": true,
+        "detail": true,
+        "img": true
+      },
+      "active": true
+    }
+  ]
+}

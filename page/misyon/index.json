@@ -1,0 +1,43 @@
+{
+  "name": {
+    "tr": "Misyonumuz",
+    "en": "Our Mission"
+  },
+  "status": "play",
+  "id": "misyon",
+  "path": "misyon",
+  "category": "",
+  "text": {
+    "tr": "<h2>Misyonumuz</h2><p>IMPEXTUR olarak misyonumuz, Türkiye'den Amerika Birleşik Devletleri'ne ürün göndermek ve ABD pazarında kalıcı biçimde büyümek isteyen firmalara tek elden, şeffaf ve kesintisiz bir ihracat altyapısı sunmaktır.</p><p>Uluslararası ticarette en büyük zorluk; nakliye, gümrükleme, depolama, iç dağıtım ve hukuki adımların farklı kurumlar arasında kopmasıdır. Biz bu altı kritik halkayı tek merkezde birleştirerek ihracatçılarımızın zamanını, sermayesini ve operasyonel güvenliğini koruyoruz.</p><h3>Misyonumuzun Temel İlkeleri</h3><ul><li><strong>Kapıdan kapıya sorumluluk:</strong> Türkiye'deki adresinizden teslim alınan her gönderiyi ABD'deki nihai teslim noktasına kadar planlı biçimde takip ederiz.</li><li><strong>Esnek ve hızlı taşıma:</strong> Florida odaklı deniz ve hava kargo seçenekleriyle hacim ve teslim süresi hedeflerinize uygun çözümler geliştiririz.</li><li><strong>Güçlü ABD altyapısı:</strong> Florida'daki 10.000 m² depomuz ve ABD geneli parça (LTL) / toplu (FTL) dağıtım ağımızla yerel erişim hızı sağlarız.</li><li><strong>Hukuki güvence:</strong> ABD pazarında ticaret yapan firmalara hukuk desteği sunarak operasyonların sağlam zeminde ilerlemesine katkı veririz.</li></ul><p>Müşterilerimizin üretim ve satışa odaklanmasını sağlamak, tüm Türkiye–ABD lojistik ve ticari geçiş yükünü güvenle üstlenmek temel varoluş nedenimizdir.</p><p>Detaylı bilgi ve sevkiyat planlaması için <a href=\"https://wa.me/905316791014\" target=\"_blank\" rel=\"noopener\">WhatsApp (+90 531 679 10 14)</a> üzerinden ekibimizle doğrudan görüşebilirsiniz.</p>",
+    "en": "<h2>Our Mission</h2><p>At IMPEXTUR, our mission is to provide companies exporting from Turkey to the United States with a single-source, transparent, and seamless operational infrastructure designed for sustainable growth in the US market.</p><p>One of the biggest obstacles in cross-border trade is fragmentation across freight forwarders, customs brokers, warehouses, domestic carriers, and legal advisors. By uniting all six functions under one accountable roof, we protect our clients' time, budget, and delivery reliability.</p><h3>Core Pillars of Our Mission</h3><ul><li><strong>Door-to-door accountability:</strong> Every shipment collected at your door in Turkey is coordinated through to final US delivery.</li><li><strong>Flexible ocean and air capacity:</strong> Florida-focused sea and air corridors matched to your shipment volume and timeline.</li><li><strong>Dedicated US hub:</strong> Our 10,000 m² Florida warehouse paired with nationwide LTL and FTL distribution gives you local speed.</li><li><strong>Legal foundation:</strong> Business legal support in the United States helps safeguard your commercial operations.</li></ul><p>We take ownership of the Turkey–USA logistics and export chain so you can focus fully on manufacturing, sales, and market expansion.</p><p>For detailed information and shipment planning, reach our team directly on <a href=\"https://wa.me/905316791014\" target=\"_blank\" rel=\"noopener\">WhatsApp (+90 531 679 10 14)</a>.</p>"
+  },
+  "desing": {
+    "header": [],
+    "body": [
+      "tp5jo4",
+      "t1ct01"
+    ],
+    "footer": []
+  },
+  "desc": {},
+  "index": 3,
+  "icon": "home",
+  "title": {
+    "tr": "Misyonumuz — IMPEXTUR",
+    "en": "Our Mission — IMPEXTUR"
+  },
+  "description": {
+    "tr": "IMPEXTUR misyonu: Türkiye'den ABD'ye ihracat ve kargo süreçlerini tek elden, şeffaf ve güvenilir biçimde yönetmek.",
+    "en": "IMPEXTUR mission: managing Turkey-to-USA cargo and export processes seamlessly under one roof."
+  },
+  "keyword": {
+    "tr": "IMPEXTUR misyon, Türkiye ABD kargo",
+    "en": "IMPEXTUR mission, Turkey USA cargo"
+  },
+  "update": "2026-12-31T10:20:32.997Z",
+  "date": "2026-05-19",
+  "sablonIzi": "a8a6ac234dced5af",
+  "sablonIziDil": {
+    "en": "3f5f6c628dec679f"
+  }
+}

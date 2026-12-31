@@ -1,0 +1,34 @@
+{
+  "id": "6hzyawlcmz",
+  "name": {
+    "tr": "Fiyat Teklifi",
+    "en": "Get a Quote"
+  },
+  "description": {
+    "tr": "IMPEXTUR — Fiyat Teklifi",
+    "en": "IMPEXTUR — Get a Quote"
+  },
+  "keyword": {
+    "tr": "IMPEXTUR, Fiyat Teklifi",
+    "en": "IMPEXTUR, Get a Quote"
+  },
+  "path": "teklif-al",
+  "icon": "article",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "7rav3j"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Fiyat Teklifi"
+  },
+  "date": "2026-12-31T10:14:16.231Z",
+  "update": "2026-12-31T10:18:09.822Z"
+}

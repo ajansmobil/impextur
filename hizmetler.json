@@ -1,0 +1,145 @@
+{
+  "data": [
+    {
+      "id": "k79bnw7vco",
+      "name": {
+        "tr": "ABD'de Firmalara Hukuk Desteği",
+        "en": "US Legal Support for Businesses"
+      },
+      "description": {
+        "tr": "ABD pazarında ticaret yapan firmalar için ticari ve operasyonel hukuk desteği sunuyoruz.",
+        "en": "Practical commercial and operational legal support for businesses expanding into the US market."
+      },
+      "path": "abd-hukuk-destegi",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "id": "yrczuwu0gu",
+      "name": {
+        "tr": "ABD Geneli Dağıtım (LTL & FTL)",
+        "en": "Nationwide USA Distribution (LTL & FTL)"
+      },
+      "description": {
+        "tr": "Parça (LTL) ve toplu (FTL) taşıma seçenekleriyle ABD'nin her yerine güvenilir dağıtım yapıyoruz.",
+        "en": "Reliable partial (LTL) and full truckload (FTL) distribution to every destination across the USA."
+      },
+      "path": "abd-geneli-dagitim",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "wzublpzma1",
+      "name": {
+        "tr": "Florida'da 10.000 m² Depo",
+        "en": "10,000 m² Warehouse in Florida"
+      },
+      "description": {
+        "tr": "Florida'daki 10.000 m² depomuzla ABD içinde güvenli stoklama, elleçleme ve hızlı sevkiyat merkezi sunuyoruz.",
+        "en": "Our 10,000 m² warehouse in Florida provides secure storage, handling, and fast US dispatch."
+      },
+      "path": "florida-10000-m2-depo",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "8n7eu607is",
+      "name": {
+        "tr": "ABD Gümrük İşlemleri",
+        "en": "US Customs Clearance"
+      },
+      "description": {
+        "tr": "ABD ithalat gümrük işlemlerini mevzuata tam uyumlu, eksiksiz belge yönetimiyle tamamlıyoruz.",
+        "en": "Compliant US import customs clearance managed with accurate documentation and zero guesswork."
+      },
+      "path": "abd-gumruk-islemleri",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "meanmdyf87",
+      "name": {
+        "tr": "Deniz ve Hava Nakliye (Florida)",
+        "en": "Ocean & Air Freight to the USA (Florida)"
+      },
+      "description": {
+        "tr": "Florida odaklı gemi ve uçak kargo hatlarıyla yükünüzü Türkiye'den ABD'ye güvenle taşıyoruz.",
+        "en": "Florida-focused ocean and air freight corridors connecting Turkey directly to the United States."
+      },
+      "path": "deniz-ve-hava-nakliye",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "id": "08d61vd4kg",
+      "name": {
+        "tr": "Türkiye'de Kapıdan Teslim Alım",
+        "en": "Door-to-Door Pickup in Turkey"
+      },
+      "description": {
+        "tr": "Ürünlerinizi Türkiye'deki adresinizden kapıdan teslim alıyor, ABD sevkiyatına uygun biçimde hazırlıyoruz.",
+        "en": "We collect your shipments directly from your door in Turkey and prepare them for US export."
+      },
+      "path": "kapidan-teslim-alim",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "index": 5
+    }
+  ],
+  "desc": [],
+  "desing": {
+    "header": [],
+    "body": [
+      "tp5jo4",
+      "pg8557"
+    ],
+    "footer": []
+  },
+  "modulestatus": {
+    "page": true,
+    "body": true,
+    "detail": true,
+    "img": true
+  }
+}

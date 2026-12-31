@@ -1,0 +1,1237 @@
+{
+  "data": [
+    {
+      "index": 0,
+      "name": "Menu",
+      "path": "menu-2",
+      "local": "header",
+      "category": "menu",
+      "id": "vey1el",
+      "desing": {
+        "bgcolor": "#0B2545",
+        "color": "#ffffff",
+        "activebgcolor": "#ffffff",
+        "activecolor": "#0B2545",
+        "height": "84px",
+        "ariaToggle": {
+          "tr": "Menüyü aç/kapat",
+          "en": "Toggle menu",
+          "ar": "تبديل القائمة"
+        },
+        "ariaClose": {
+          "tr": "Menüyü kapat",
+          "en": "Close menu"
+        },
+        "logobg": "transparent",
+        "logoborder": "none",
+        "logoradius": "0",
+        "logopad": "0",
+        "logopadmobil": "0",
+        "logomaxh": "100px",
+        "logoimg": "",
+        "tekSatir": "",
+        "langcolor": "currentColor",
+        "langbg": "transparent",
+        "logoDark": "",
+        "duzen": "",
+        "ctaText": {
+          "tr": "WhatsApp",
+          "en": "WhatsApp"
+        },
+        "ctaHref": "https://wa.me/905316791014",
+        "temaDugmesi": "",
+        "temaAnahtar": ""
+      },
+      "version": "1.0.0",
+      "icon": "menu"
+    },
+    {
+      "name": "Slider",
+      "path": "slider",
+      "local": "header",
+      "category": "slider",
+      "id": "k4t90c",
+      "data": [],
+      "desing": {
+        "delay": 3000,
+        "margin": "0px 0 0 0"
+      },
+      "version": "1.0.0",
+      "icon": "view_carousel",
+      "index": 1
+    },
+    {
+      "name": "İletişim",
+      "path": "contact-3",
+      "local": "body",
+      "category": "contact",
+      "id": "fhxr98",
+      "desing": {
+        "color": "var(--mx-site-text, #0B2545)",
+        "name": {
+          "tr": "Doğrudan İletişim",
+          "en": "Direct Contact"
+        },
+        "margin": "30px 0px 30px 0px",
+        "stil": "",
+        "linkcolor": "var(--mx-site-primary, #134074)"
+      },
+      "data": [
+        {
+          "icon": "chat",
+          "text": {
+            "tr": "WhatsApp: +90 531 679 10 14",
+            "en": "WhatsApp: +90 531 679 10 14"
+          },
+          "url": "https://wa.me/905316791014"
+        },
+        {
+          "icon": "phone",
+          "text": {
+            "tr": "Telefon: +90 531 679 10 14",
+            "en": "Phone: +90 531 679 10 14"
+          },
+          "url": "tel:+905316791014"
+        }
+      ],
+      "version": "1.0.0",
+      "icon": "contact_mail",
+      "index": 2
+    },
+    {
+      "name": "Maps",
+      "path": "map",
+      "local": "body",
+      "category": "map",
+      "id": "bi4hta",
+      "desing": {
+        "height": "200",
+        "opacity": "0.5",
+        "backgroundcolor": "#ffffff",
+        "color": "#1e3046",
+        "img": "",
+        "externalUrl": "",
+        "stil": "",
+        "address": "",
+        "phone": "+90 531 679 10 14",
+        "email": "",
+        "badgeText": {
+          "tr": "Konumumuz",
+          "en": "Our Location",
+          "ar": "موقعنا"
+        },
+        "infoTitle": {
+          "tr": "Bize Ulaşın",
+          "en": "Contact Us",
+          "ar": "اتصل بنا"
+        },
+        "directions": {
+          "tr": "Yol tarifi al",
+          "en": "Get directions",
+          "ar": "احصل على الاتجاهات"
+        }
+      },
+      "version": "1.0.0",
+      "icon": "map",
+      "index": 3
+    },
+    {
+      "index": 4,
+      "name": "Page Desing",
+      "path": "page-desing-5",
+      "local": "body",
+      "category": "page",
+      "id": "tp5jo4",
+      "desing": {
+        "height": "200",
+        "opacity": "0.5",
+        "font-size": "32",
+        "backgroundcolor": "#0B2545",
+        "menu-active": "#134074",
+        "stil": "",
+        "activetext": "#fff",
+        "textcolor": "#fff",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "border_radius": "8px",
+        "card_shadow": "0 10px 28px rgba(0, 0, 0, 0.08)",
+        "color": "var(--mx-site-text, #111111)",
+        "colortitle": "var(--mx-site-text, #111111)",
+        "coloractive": "var(--mx-site-primary, #134074)",
+        "ui": {
+          "tr": {
+            "home": "Anasayfa",
+            "products": "Ürünler",
+            "dimensions": "Ölçüler",
+            "dimNote": "Standart üretim referansıdır; proje bazında özelleştirilebilir.",
+            "quote": "Teklif Al",
+            "whatsapp": "WhatsApp",
+            "prev": "Önceki",
+            "next": "Sonraki"
+          },
+          "en": {
+            "home": "Home",
+            "products": "Products",
+            "dimensions": "Dimensions",
+            "dimNote": "Standard production reference; customizable per project.",
+            "quote": "Get Quote",
+            "whatsapp": "WhatsApp",
+            "prev": "Previous",
+            "next": "Next"
+          },
+          "ar": {
+            "home": "الرئيسية",
+            "products": "المنتجات",
+            "dimensions": "الأبعاد",
+            "dimNote": "مرجع إنتاج قياسي؛ قابل للتخصيص حسب المشروع.",
+            "quote": "عرض سعر",
+            "whatsapp": "واتساب",
+            "prev": "السابق",
+            "next": "التالي"
+          }
+        },
+        "noTitle": {
+          "tr": "Başlık Yok",
+          "en": "No title",
+          "ar": "بدون عنوان"
+        },
+        "productNavAria": {
+          "tr": "Ürün navigasyonu",
+          "en": "Product navigation",
+          "ar": "تنقل المنتج"
+        }
+      },
+      "version": "1.0.0",
+      "icon": "web"
+    },
+    {
+      "name": "Footer 1",
+      "path": "footer-1",
+      "local": "footer",
+      "category": "footer",
+      "id": "txt39m",
+      "desing": {
+        "bgcolor": "#0B2545",
+        "color": "#ffffff",
+        "img": "",
+        "imgwidth": "250px",
+        "stil": "",
+        "showlang": true,
+        "showsocial": true,
+        "social": [],
+        "langcolor": "",
+        "cerezTercih": true
+      },
+      "data": [],
+      "version": "1.0.0",
+      "icon": "web_asset",
+      "index": 5
+    },
+    {
+      "id": "t1ls01",
+      "name": "Ana Sayfa Liste",
+      "path": "page-list",
+      "local": "body",
+      "category": "page-list",
+      "version": "1.0.0",
+      "icon": "grid_view",
+      "desing": {
+        "page": "hizmetler",
+        "size": 3,
+        "category": "",
+        "aspect-ratio": "1 / 1",
+        "eyebrow": {
+          "tr": "Hizmetlerimiz",
+          "en": "Our Services"
+        },
+        "sectionTitle": {
+          "tr": "Türkiye'den ABD'ye Hizmetler",
+          "en": "Turkey to USA Services"
+        },
+        "sectionSubtitle": {
+          "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava, gümrük, depo, dağıtım, hukuk.",
+          "en": "All-in-one from Turkey to the USA: pickup, ocean + air, customs, warehouse, distribution, legal."
+        },
+        "ctaLabel": {
+          "tr": "Tümünü Gör",
+          "en": "View All"
+        },
+        "showAllProducts": false,
+        "margin": "20px 0px 20px 0px",
+        "bgcolor": "transparent",
+        "cardbg": "#ffffff",
+        "titlecolor": "#111827",
+        "textcolor": "#4b5563",
+        "bordercolor": "rgba(17, 24, 39, 0.1)",
+        "radius": "14px",
+        "accent": "#1e3a5f"
+      },
+      "index": 6
+    },
+    {
+      "id": "t1in01",
+      "name": "Tanitim",
+      "path": "module-1",
+      "local": "body",
+      "category": "module",
+      "version": "1.1.0",
+      "icon": "business",
+      "desing": {
+        "name": {
+          "tr": "Türkiye'den ABD'ye Tek Elden",
+          "en": "End-to-End Turkey to USA"
+        },
+        "description": {
+          "tr": "Kapıdan alım, deniz + hava nakliye, ABD gümrük, Florida'da 10.000 m² depo, ABD geneli dağıtım ve hukuk desteği.",
+          "en": "Door-to-door pickup, ocean + air freight, US customs, 10,000 m² Florida warehouse, nationwide distribution, and legal support."
+        },
+        "name2": {
+          "tr": "Florida Odaklı Altyapı",
+          "en": "Florida-Based Hub"
+        },
+        "spot2": {
+          "tr": "10.000 m² depomuzla ABD giriş ve dağıtım süreçlerini hızlandırıyoruz.",
+          "en": "Our 10,000 m² warehouse accelerates US entry and fulfillment."
+        },
+        "icon2": "visibility",
+        "name3": {
+          "tr": "Tek Muhatap Güvencesi",
+          "en": "Single Point of Contact"
+        },
+        "spot3": {
+          "tr": "Lojistikten hukuka tüm aşamaları tek elden yönetiyoruz.",
+          "en": "We coordinate every stage from logistics to legal support."
+        },
+        "icon3": "flag",
+        "img": "",
+        "bgcolor": "#0B2545",
+        "fontcolor": "#ffffff",
+        "margintop": "20",
+        "marginbotton": "20",
+        "title": {
+          "tr": "IMPEXTUR",
+          "en": "IMPEXTUR"
+        },
+        "stil": ""
+      },
+      "index": 7
+    },
+    {
+      "id": "t1st01",
+      "name": "İstatistik",
+      "path": "stats-1",
+      "local": "body",
+      "category": "stats",
+      "version": "1.0.0",
+      "icon": "monitoring",
+      "desing": {
+        "max": "1240px",
+        "gradient": "linear-gradient(135deg, #0B2545 0%, #134074 100%)",
+        "numbercolor": "#FBBF24",
+        "labelcolor": "#F1F5F9",
+        "stil": "",
+        "iconsize": "48px",
+        "iconbox": "80px"
+      },
+      "data": [
+        {
+          "number": 10000,
+          "suffix": " m²",
+          "label": {
+            "tr": "Florida'da Depo Alanı",
+            "en": "Warehouse Space in Florida"
+          },
+          "icon": "warehouse"
+        },
+        {
+          "number": 6,
+          "suffix": "",
+          "label": {
+            "tr": "Tek Elden Entegre Hizmet",
+            "en": "Integrated End-to-End Services"
+          },
+          "icon": "hub"
+        },
+        {
+          "number": 2,
+          "suffix": "",
+          "label": {
+            "tr": "Taşıma Modu: Deniz & Hava",
+            "en": "Freight Modes: Ocean & Air"
+          },
+          "icon": "flight_takeoff"
+        },
+        {
+          "number": 1,
+          "suffix": "",
+          "label": {
+            "tr": "Tek Muhatap, Uçtan Uca Süreç",
+            "en": "Single Point of Contact"
+          },
+          "icon": "verified"
+        }
+      ],
+      "index": 8
+    },
+    {
+      "id": "t1ct01",
+      "name": "CTA",
+      "path": "cta-1",
+      "local": "body",
+      "category": "cta",
+      "version": "1.1.0",
+      "icon": "campaign",
+      "desing": {
+        "max": "1240px",
+        "gradient": "linear-gradient(135deg, #0B2545 0%, #134074 100%)",
+        "btnbg": "#0B6B4F",
+        "btncolor": "#ffffff",
+        "title": {
+          "tr": "ABD İhracat Sürecinizi Tek Elden Yönetin",
+          "en": "Manage Your US Export End-to-End"
+        },
+        "description": {
+          "tr": "WhatsApp hattımızdan (+90 531 679 10 14) ekibimize doğrudan ulaşın.",
+          "en": "Reach our team directly on WhatsApp (+90 531 679 10 14)."
+        },
+        "btn1Text": {
+          "tr": "WhatsApp ile Ulaşın",
+          "en": "Message on WhatsApp"
+        },
+        "btn1Url": "https://wa.me/905316791014",
+        "btn2Text": {
+          "tr": "Hizmetlerimiz",
+          "en": "Our Services"
+        },
+        "btn2Url": "hizmetlerimiz",
+        "stil": ""
+      },
+      "index": 9
+    },
+    {
+      "id": "t1plpr",
+      "name": "Ürünler Liste",
+      "path": "page-list",
+      "local": "body",
+      "category": "page-list",
+      "version": "1.0.0",
+      "icon": "grid_view",
+      "desing": {
+        "page": "hizmetler",
+        "size": 3,
+        "category": "",
+        "aspect-ratio": "1 / 1",
+        "eyebrow": {
+          "tr": "Hizmetlerimiz",
+          "en": "Our Services"
+        },
+        "sectionTitle": {
+          "tr": "Türkiye'den ABD'ye Hizmetler",
+          "en": "Turkey to USA Services"
+        },
+        "sectionSubtitle": {
+          "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava, gümrük, depo, dağıtım, hukuk.",
+          "en": "All-in-one from Turkey to the USA: pickup, ocean + air, customs, warehouse, distribution, legal."
+        },
+        "ctaLabel": {
+          "tr": "Tümünü Gör",
+          "en": "View All"
+        },
+        "showAllProducts": false,
+        "margin": "20px 0px 20px 0px",
+        "bgcolor": "transparent",
+        "cardbg": "#ffffff",
+        "titlecolor": "#111827",
+        "textcolor": "#4b5563",
+        "bordercolor": "rgba(17, 24, 39, 0.1)",
+        "radius": "14px",
+        "accent": "#1e3a5f"
+      },
+      "index": 10
+    },
+    {
+      "name": "Slider Text",
+      "data": [],
+      "desing": {
+        "delay": 5000,
+        "height": "520px",
+        "max": "1200px",
+        "overlay": "0.45",
+        "align": "left",
+        "layout": "",
+        "titlecolor": "#ffffff",
+        "desccolor": "rgba(255, 255, 255, 0.88)",
+        "btncolor": "#ffffff",
+        "btnbg": "#0a58ca",
+        "border_radius": "8px",
+        "margin": "0",
+        "bgcolor": "#111111",
+        "prevLabel": {
+          "tr": "Önceki slayt",
+          "en": "Previous slide",
+          "ar": "الشريحة السابقة"
+        },
+        "nextLabel": {
+          "tr": "Sonraki slayt",
+          "en": "Next slide",
+          "ar": "الشريحة التالية"
+        }
+      },
+      "category": "slider",
+      "description": "Hero slider: bg arka plan, img on plan. layout: left (gorsel sol) veya right (gorsel sag); yoksa sirali alternatif. img yoksa metin ortada.",
+      "version": "2.3.2",
+      "icon": "view_carousel",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "ljlzv0",
+      "path": "slider-text",
+      "local": "header",
+      "index": 11
+    },
+    {
+      "name": "Hizmet Grid 1",
+      "desing": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface-2, #F5F8FC)",
+        "accent": "var(--mx-site-text)",
+        "titlecolor": "var(--mx-site-text, #0B2545)",
+        "textcolor": "var(--mx-site-text, #334155)",
+        "badge": {
+          "tr": "HİZMETLERİMİZ",
+          "en": "OUR SERVICES"
+        },
+        "title": {
+          "tr": "Türkiye'den ABD'ye 6 Entegre Hizmet",
+          "en": "6 Integrated Services from Turkey to the USA"
+        },
+        "description": {
+          "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava, gümrük, depo, dağıtım, hukuk.",
+          "en": "All-in-one from Turkey to the USA: door-to-door pickup, ocean + air freight, customs, Florida warehouse, nationwide distribution, and legal support."
+        },
+        "page": "hizmetler",
+        "size": 3,
+        "category": "",
+        "aspect-ratio": "16 / 10",
+        "linkText": {
+          "tr": "Detayları İncele",
+          "en": "View Details"
+        },
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)"
+      },
+      "category": "page-list",
+      "description": "Hizmet/sayfa grid modülü. page-list mantığı ile webmakerdata[page].data okur; üstte rozet + başlık, kartlarda görsel, başlık, kısa açıklama ve hover.",
+      "version": "1.1.0",
+      "icon": "grid_view",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "f9252p",
+      "path": "hizmet-grid-1",
+      "local": "body",
+      "data": [],
+      "index": 12
+    },
+    {
+      "name": "Page Desing 2",
+      "desing": {
+        "height": "100",
+        "opacity": "0.5",
+        "font-size": "50",
+        "backgroundcolor": "#000",
+        "textcolor": "#fff",
+        "category": "page"
+      },
+      "category": "page",
+      "description": "Page Desing 2 modülü. 2 farklı web projesinde kullanılmaktadır. İçerik sunumu ve görsel düzenleme için tasarlanmıştır.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "nehw02",
+      "path": "page-text",
+      "local": "body",
+      "data": [],
+      "index": 13
+    },
+    {
+      "name": "Contact 6",
+      "desing": {
+        "max": "1200px",
+        "badge": {
+          "tr": "Teklif Al",
+          "en": "Get a Quote"
+        },
+        "title": {
+          "tr": "IMPEXTUR ile İletişime Geçin",
+          "en": "Contact IMPEXTUR"
+        },
+        "description": {
+          "tr": "Türkiye'den ABD'ye kargo ve ihracat süreçleriniz için WhatsApp hattımızdan bize ulaşın.",
+          "en": "Contact us via WhatsApp for your Turkey-to-USA cargo and export operations."
+        },
+        "phone": "+90 531 679 10 14",
+        "email": "",
+        "address": {
+          "tr": "Türkiye – Florida, ABD",
+          "en": "Turkey – Florida, USA"
+        },
+        "hours": {
+          "tr": "WhatsApp Destek: +90 531 679 10 14",
+          "en": "WhatsApp Support: +90 531 679 10 14"
+        },
+        "addressTitle": {
+          "tr": "Adres",
+          "en": "Address"
+        },
+        "phoneTitle": {
+          "tr": "Telefon",
+          "en": "Phone"
+        },
+        "phoneRaw": "905316791014",
+        "emailTitle": {
+          "tr": "E-posta",
+          "en": "E-mail"
+        },
+        "hoursTitle": {
+          "tr": "Çalışma Saatleri",
+          "en": "Working Hours"
+        },
+        "namePlaceholder": {
+          "tr": "Adınız Soyadınız",
+          "en": "Your Full Name"
+        },
+        "emailPlaceholder": {
+          "tr": "E-posta Adresiniz",
+          "en": "Your E-mail Address"
+        },
+        "phonePlaceholder": {
+          "tr": "Telefon Numaranız",
+          "en": "Your Phone Number"
+        },
+        "servicePlaceholder": {
+          "tr": "Hizmet Seçiniz",
+          "en": "Select a Service"
+        },
+        "services": {
+          "tr": "alim|Kapıdan Teslim Alım|nakliye|Deniz & Hava Nakliye (Florida)|gumruk|ABD Gümrük İşlemleri|depo|Florida 10.000 m² Depo|dagitim|ABD Geneli Dağıtım (LTL/FTL)|hukuk|ABD Hukuk Desteği",
+          "en": "pickup|Door-to-Door Pickup|freight|Ocean & Air Freight (Florida)|customs|US Customs Clearance|warehouse|10,000 m² Florida Warehouse|distribution|Nationwide USA Distribution (LTL/FTL)|legal|US Legal Support"
+        },
+        "messagePlaceholder": {
+          "tr": "Mesajınız...",
+          "en": "Your message..."
+        },
+        "formAction": "",
+        "submitText": {
+          "tr": "Mesaj Gönder",
+          "en": "Send Message"
+        }
+      },
+      "category": "contact",
+      "description": "Modern iletişim formu modülü. Gradient ikon kartları, profesyonel form tasarımı ve hover efektleri.",
+      "version": "1.0.0",
+      "icon": "contact_mail",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "7rav3j",
+      "path": "contact-6",
+      "local": "body",
+      "data": [],
+      "index": 14
+    },
+    {
+      "name": {
+        "tr": "Takip Sorgu — Adım Çizelgesi",
+        "en": "Tracking Lookup — Stepper"
+      },
+      "description": "Kod girişi → durum. Sonucu, desing.adimlar ile tanımlanan süreç aşamaları üzerinde numaralı bir adım çizelgesiyle gösterir. Statik kipte data[] kayıtlarında arar; desing.apiUrl tanımlıysa GET {apiUrl}?kod=… ile sorgular (yükleniyor / bulunamadı / hata / çevrim dışı durumları).",
+      "path": "takip-sorgu-2",
+      "local": "body",
+      "category": "takip",
+      "subCategory": "adim-cizelgesi",
+      "version": "1.0.0",
+      "update": "2026-11-01",
+      "icon": "manage_search",
+      "tags": [
+        "takip",
+        "sorgu",
+        "durum",
+        "tracking",
+        "lookup"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": true,
+        "kaynak": "desing/data; opsiyonel desing.apiUrl"
+      },
+      "desing": {
+        "max": "960px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "errcolor": "color-mix(in srgb, #b42318 74%, var(--mx-site-text, #1b1b1b))",
+        "okcolor": "color-mix(in srgb, #1f7a3d 80%, var(--mx-site-text, #1b1b1b))",
+        "warncolor": "color-mix(in srgb, #8a5a00 82%, var(--mx-site-text, #1b1b1b))",
+        "radius": "14px",
+        "eyebrow": {
+          "tr": "Takip",
+          "en": "Tracking"
+        },
+        "title": {
+          "tr": "Durum sorgulama",
+          "en": "Status lookup"
+        },
+        "description": {
+          "tr": "Size verilen takip kodunu yazarak güncel durumu görün.",
+          "en": "Enter the tracking code you were given to see the current status."
+        },
+        "apiUrl": "",
+        "kodEtiket": {
+          "tr": "Takip kodu",
+          "en": "Tracking code"
+        },
+        "kodYer": {
+          "tr": "Kodu yazın",
+          "en": "Enter the code"
+        },
+        "sorgulaBtn": {
+          "tr": "Sorgula",
+          "en": "Look up"
+        },
+        "ipucu": {
+          "tr": "Örnek kayıt kodu: ORNEK-0001",
+          "en": "Sample record code: ORNEK-0001"
+        },
+        "bekleniyor": {
+          "tr": "Sorgulanıyor…",
+          "en": "Looking up…"
+        },
+        "bulunamadi": {
+          "tr": "Bu koda ait kayıt bulunamadı. Kodu kontrol edip yeniden deneyin.",
+          "en": "No record was found for this code. Check the code and try again."
+        },
+        "hata": {
+          "tr": "Sorgu şu anda yapılamadı. Lütfen daha sonra yeniden deneyin.",
+          "en": "The lookup could not be completed right now. Please try again later."
+        },
+        "cevrimdisi": {
+          "tr": "İnternet bağlantısı yok. Bağlantı gelince yeniden deneyin.",
+          "en": "You are offline. Try again when the connection is back."
+        },
+        "bosKod": {
+          "tr": "Lütfen bir takip kodu yazın.",
+          "en": "Please enter a tracking code."
+        },
+        "sonucBaslik": {
+          "tr": "Sorgu sonucu",
+          "en": "Lookup result"
+        },
+        "durumEtiket": {
+          "tr": "Durum",
+          "en": "Status"
+        },
+        "tarihEtiket": {
+          "tr": "Son güncelleme",
+          "en": "Last update"
+        },
+        "aciklamaEtiket": {
+          "tr": "Açıklama",
+          "en": "Details"
+        },
+        "gecmisBaslik": {
+          "tr": "Hareketler",
+          "en": "History"
+        },
+        "adimlar": {
+          "tr": [
+            "Alındı",
+            "İşlemde",
+            "Hazır",
+            "Tamamlandı"
+          ],
+          "en": [
+            "Received",
+            "In progress",
+            "Ready",
+            "Completed"
+          ]
+        },
+        "adimTamam": {
+          "tr": "tamamlandı",
+          "en": "completed"
+        },
+        "adimSimdi": {
+          "tr": "şu anki aşama",
+          "en": "current step"
+        },
+        "adimBekliyor": {
+          "tr": "bekliyor",
+          "en": "pending"
+        },
+        "asamaEtiket": {
+          "tr": "Aşama",
+          "en": "Step"
+        },
+        "noscript": {
+          "tr": "Sorgu için tarayıcınızda JavaScript açık olmalıdır.",
+          "en": "JavaScript must be enabled in your browser to run the lookup."
+        }
+      },
+      "data": [
+        {
+          "kod": "ORNEK-0001",
+          "adim": 1,
+          "durum": {
+            "tr": "İşlemde",
+            "en": "In progress"
+          },
+          "aciklama": {
+            "tr": "Bu örnek kaydı kendi verinizle değiştirin ya da desing.apiUrl tanımlayın.",
+            "en": "Replace this sample record with your own data or set desing.apiUrl."
+          },
+          "tarih": "",
+          "gecmis": [
+            {
+              "tarih": "",
+              "metin": {
+                "tr": "Kayıt alındı",
+                "en": "Record received"
+              }
+            },
+            {
+              "tarih": "",
+              "metin": {
+                "tr": "İşleme başlandı",
+                "en": "Processing started"
+              }
+            }
+          ]
+        }
+      ],
+      "id": "f9h6ve",
+      "index": 15
+    },
+    {
+      "name": {
+        "tr": "Lojistik Açılış — eylem paneli",
+        "en": "Logistics Hero — action panel"
+      },
+      "description": {
+        "tr": "Ziyaretçiyi niyetine göre yönlendiren açılış: başlık + metin + sayaçlar (ülke/hizmet sayısı kategorilerden SAYILIR, sabit değer yalnız desing'den) ve «Ne yapmak istiyorsunuz?» eylem paneli (teklif, hacim hesabı, gönderi takip, WhatsApp — yalnız sitede var olan sayfalar). desing.stil: bolunmus (koyu zemin, 6/6 ızgara, sağda beyaz eylem kartı) | ust-kart (üstte geniş görsel bandı, altında görsele binen beyaz kart; eylemler 2×2). Görsel LCP: fetchpriority=high + boyutlu. 19 Kas 2026 — hanbroscargo kurumsal temaları.",
+        "en": "Intent-led hero: heading, text and counters (country/service counts are COUNTED from categories; fixed values only from desing) plus a «What would you like to do?» action panel (quote, volume calculator, tracking, WhatsApp — only pages that exist). desing.stil: bolunmus (dark ground, 6/6 grid, white action card) | ust-kart (wide image band with an overlapping white card; actions 2×2)."
+      },
+      "version": "1.0.0",
+      "icon": "dashboard_customize",
+      "category": "hero",
+      "subCategory": "lojistik-hero",
+      "tags": [
+        "hero",
+        "acilis",
+        "lojistik",
+        "nakliyat",
+        "eylem",
+        "sayac",
+        "takip"
+      ],
+      "desing": {
+        "stil": "bolunmus",
+        "max": "1240px",
+        "ust": {
+          "tr": "TÜRKİYE → ABD KARGO & İHRACAT",
+          "en": "TURKEY → USA CARGO & EXPORT"
+        },
+        "baslik": {
+          "tr": "Türkiye'den ABD'ye Tek Elden Lojistik ve İhracat",
+          "en": "End-to-End Cargo and Export from Turkey to the USA"
+        },
+        "metin": {
+          "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava, gümrük, depo, dağıtım, hukuk. Florida'da 10.000 m² depomuzla yükünüzü güvenle ABD'nin her noktasına ulaştırıyoruz.",
+          "en": "All-in-one from Turkey to the USA: door-to-door pickup, ocean + air freight, US customs, Florida warehouse, nationwide distribution, and legal support. Backed by our 10,000 m² facility in Florida."
+        },
+        "img": "",
+        "alt": {
+          "tr": "IMPEXTUR Türkiye ABD kargo ve ihracat lojistiği",
+          "en": "IMPEXTUR Turkey to USA cargo and export logistics"
+        },
+        "panelBaslik": {
+          "tr": "Hızlı Başlayın",
+          "en": "Get Started"
+        },
+        "eylemler": [
+          {
+            "ikon": "chat",
+            "ad": {
+              "tr": "WhatsApp ile Teklif Al",
+              "en": "Get a Quote on WhatsApp"
+            },
+            "aciklama": {
+              "tr": "+90 531 679 10 14 — Doğrudan uzman ekibimizle görüşün",
+              "en": "+90 531 679 10 14 — Speak directly with our team"
+            },
+            "url": "wa"
+          },
+          {
+            "ikon": "local_shipping",
+            "ad": {
+              "tr": "6 Entegre Hizmetimiz",
+              "en": "Our 6 Integrated Services"
+            },
+            "aciklama": {
+              "tr": "Alım, deniz+hava, gümrük, Florida depo, dağıtım, hukuk",
+              "en": "Pickup, ocean+air, customs, Florida warehouse, distribution, legal"
+            },
+            "url": "hizmetlerimiz"
+          },
+          {
+            "ikon": "warehouse",
+            "ad": {
+              "tr": "Florida'da 10.000 m² Depo",
+              "en": "10,000 m² Florida Warehouse"
+            },
+            "aciklama": {
+              "tr": "Stoklama, paletleme ve ABD içi çıkış merkezi",
+              "en": "Storage, palletizing, and US fulfillment hub"
+            },
+            "url": "florida-10000-m2-depo"
+          },
+          {
+            "ikon": "info",
+            "ad": {
+              "tr": "Hakkımızda",
+              "en": "About IMPEXTUR"
+            },
+            "aciklama": {
+              "tr": "Türkiye–ABD hattında tek elden çalışma modelimiz",
+              "en": "Our single-source Turkey–USA operating model"
+            },
+            "url": "hakkimizda"
+          }
+        ],
+        "sayaclar": [
+          {
+            "deger": {
+              "tr": "10.000 m²",
+              "en": "10,000 m²"
+            },
+            "etiket": {
+              "tr": "Florida Depo Alanı",
+              "en": "Florida Warehouse"
+            }
+          },
+          {
+            "kategori": "hizmetler",
+            "etiket": {
+              "tr": "Entegre Hizmet",
+              "en": "Integrated Services"
+            }
+          },
+          {
+            "deger": {
+              "tr": "Deniz + Hava",
+              "en": "Ocean + Air"
+            },
+            "etiket": {
+              "tr": "Florida Odaklı Hat",
+              "en": "Florida-Focused Freight"
+            }
+          },
+          {
+            "deger": {
+              "tr": "LTL & FTL",
+              "en": "LTL & FTL"
+            },
+            "etiket": {
+              "tr": "ABD Geneli Dağıtım",
+              "en": "Nationwide USA Delivery"
+            }
+          }
+        ],
+        "tel": "905316791014",
+        "waMesaj": {
+          "tr": "Merhaba IMPEXTUR, Türkiye'den ABD'ye kargo ve ihracat hizmetleriniz hakkında bilgi almak istiyorum.",
+          "en": "Hello IMPEXTUR, I would like information about your Turkey to USA cargo and export services."
+        },
+        "bg": "#0B2545",
+        "yazi": "#ffffff",
+        "muted": "color-mix(in srgb, #ffffff 80%, #06201e)",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "kartYazi": "var(--mx-site-text, #10201e)",
+        "kartMuted": "color-mix(in srgb, var(--mx-site-text, #10201e) 70%, var(--mx-site-bg, #ffffff))",
+        "accent": "#134074",
+        "accentText": "#ffffff",
+        "vurgu": "#cedc00",
+        "vurguYazi": "#06201e",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #10201e) 12%, transparent)",
+        "bgcolor": "#06201e",
+        "color": "#ffffff"
+      },
+      "data": [],
+      "id": "3x72xv",
+      "path": "lojistik-hero-panel",
+      "local": "body",
+      "index": 16
+    },
+    {
+      "name": {
+        "tr": "Lojistik — taşınma süreci adımları",
+        "en": "Logistics — moving process steps"
+      },
+      "description": {
+        "tr": "«Nasıl çalışır» bloğu: numaralı adımlar (desing.adimlar: ikon · başlık · metin · isteğe bağlı bağlantı) + sonda eylem düğmesi. desing.stil: yatay (adımlar bir hatla bağlı sütunlar; görünür olunca hat soldan dolar) | dikey (solda yapışkan başlık, sağda büyük rakamlı dikey akış). Bağlantı yalnız sitede var olan sayfaya. 19 Kas 2026 — hanbroscargo kurumsal temaları.",
+        "en": "«How it works» block: numbered steps (desing.adimlar: icon · title · text · optional link) with a closing action button. desing.stil: yatay (columns joined by a line that fills when visible) | dikey (sticky heading, large-numeral vertical flow)."
+      },
+      "version": "1.0.1",
+      "icon": "conversion_path",
+      "category": "steps",
+      "subCategory": "lojistik",
+      "tags": [
+        "surec",
+        "adim",
+        "nasil-calisir",
+        "lojistik",
+        "nakliyat"
+      ],
+      "desing": {
+        "stil": "yatay",
+        "max": "1240px",
+        "ust": {
+          "tr": "NASIL ÇALIŞIYORUZ?",
+          "en": "HOW IT WORKS"
+        },
+        "baslik": {
+          "tr": "Türkiye'den ABD'ye 6 Adımda Kesintisiz İhracat",
+          "en": "Seamless Turkey-to-USA Export in 6 Steps"
+        },
+        "metin": {
+          "tr": "Ürünlerinizi Türkiye'de kapınızdan alıyor, ABD'deki alıcıya ulaşana dek tüm lojistik, depolama ve hukuki süreci tek merkezden yönetiyoruz.",
+          "en": "We pick up your cargo at your door in Turkey and manage every freight, customs, warehousing, distribution, and legal step through one team."
+        },
+        "adimlar": [
+          {
+            "ikon": "local_shipping",
+            "baslik": {
+              "tr": "Kapıdan Teslim Alım",
+              "en": "Door-to-Door Pickup"
+            },
+            "metin": {
+              "tr": "Türkiye'nin her yerindeki adresinizden ürünlerinizi teslim alıp ihracata hazırlarız.",
+              "en": "We collect shipments directly from your facility anywhere in Turkey."
+            },
+            "url": "kapidan-teslim-alim",
+            "link": {
+              "tr": "Detay",
+              "en": "Details"
+            }
+          },
+          {
+            "ikon": "directions_boat",
+            "baslik": {
+              "tr": "Deniz & Hava Nakliye",
+              "en": "Ocean & Air Freight"
+            },
+            "metin": {
+              "tr": "Florida odaklı deniz ve hava kargo hatlarıyla yükünüzü ABD'ye taşırız.",
+              "en": "Florida-focused ocean and air freight solutions tailored to your schedule."
+            },
+            "url": "deniz-ve-hava-nakliye",
+            "link": {
+              "tr": "Detay",
+              "en": "Details"
+            }
+          },
+          {
+            "ikon": "gavel",
+            "baslik": {
+              "tr": "ABD Gümrük İşlemleri",
+              "en": "US Customs Clearance"
+            },
+            "metin": {
+              "tr": "ABD ithalat gümrükleme süreçlerini eksiksiz evrak ve mevzuat uyumuyla tamamlarız.",
+              "en": "Compliant US import clearance handled with full documentation accuracy."
+            },
+            "url": "abd-gumruk-islemleri",
+            "link": {
+              "tr": "Detay",
+              "en": "Details"
+            }
+          },
+          {
+            "ikon": "warehouse",
+            "baslik": {
+              "tr": "Florida 10.000 m² Depo",
+              "en": "10,000 m² Florida Warehouse"
+            },
+            "metin": {
+              "tr": "Florida'daki 10.000 m² depomuzda güvenle stoklar, elleçler ve sevkiyata hazırlarız.",
+              "en": "Secure storage, inventory handling, and staging at our 10,000 m² Florida hub."
+            },
+            "url": "florida-10000-m2-depo",
+            "link": {
+              "tr": "Detay",
+              "en": "Details"
+            }
+          },
+          {
+            "ikon": "route",
+            "baslik": {
+              "tr": "ABD Geneli Dağıtım",
+              "en": "Nationwide USA Delivery"
+            },
+            "metin": {
+              "tr": "Parça (LTL) ve tam araç (FTL) seçenekleriyle ABD'nin her yerine dağıtım yaparız.",
+              "en": "Partial (LTL) and full truckload (FTL) delivery across the entire United States."
+            },
+            "url": "abd-geneli-dagitim",
+            "link": {
+              "tr": "Detay",
+              "en": "Details"
+            }
+          },
+          {
+            "ikon": "balance",
+            "baslik": {
+              "tr": "ABD Hukuk Desteği",
+              "en": "US Legal Support"
+            },
+            "metin": {
+              "tr": "ABD pazarında faaliyet gösteren firmalara ticari ve operasyonel hukuk desteği sunarız.",
+              "en": "Dedicated legal support for Turkish and international businesses operating in the USA."
+            },
+            "url": "abd-hukuk-destegi",
+            "link": {
+              "tr": "Detay",
+              "en": "Details"
+            }
+          }
+        ],
+        "ctaAd": {
+          "tr": "Tüm Hizmetleri Gör",
+          "en": "Explore All Services"
+        },
+        "ctaUrl": "hizmetlerimiz",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #10201e)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #10201e) 70%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface-2, #f1f6f5)",
+        "accent": "var(--mx-site-text)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurgu": "#cedc00",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #10201e) 14%, transparent)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #10201e)"
+      },
+      "data": [],
+      "id": "6xfdqr",
+      "path": "lojistik-surec",
+      "local": "body",
+      "index": 17
+    },
+    {
+      "name": {
+        "tr": "Lojistik — teklif + WhatsApp çağrı bandı",
+        "en": "Logistics — quote + WhatsApp call band"
+      },
+      "description": {
+        "tr": "Sayfa arasında dönüşüm bandı: başlık + kısa metin + «Teklif al» (iç sayfa, yalnız varsa), WhatsApp (desing.tel, isteğe bağlı hazır mesaj) ve telefon. desing.stil: vurgu (lime zemin, koyu yazı, eğik kesimli kenar) | koyu (koyu zemin, ızgara deseni) | acik (açık yüzey, ince çerçeveli kutu). 19 Kas 2026 — hanbroscargo kurumsal temaları.",
+        "en": "Conversion band: heading, short text, «Get a quote» (internal, only if it exists), WhatsApp (desing.tel, optional message) and phone. desing.stil: vurgu (lime ground, slanted edge) | koyu (dark ground, grid pattern) | acik (light boxed)."
+      },
+      "version": "1.0.0",
+      "icon": "campaign",
+      "category": "cta",
+      "subCategory": "lojistik",
+      "tags": [
+        "cta",
+        "teklif",
+        "whatsapp",
+        "telefon",
+        "lojistik"
+      ],
+      "desing": {
+        "stil": "koyu",
+        "max": "1240px",
+        "baslik": {
+          "tr": "Türkiye'den ABD'ye Yükünüzü Birlikte Planlayalım",
+          "en": "Plan Your Turkey-to-USA Shipment Today"
+        },
+        "metin": {
+          "tr": "Kapıdan alım, deniz/hava nakliye, ABD gümrük, Florida 10.000 m² depo, LTL/FTL dağıtım ve hukuk desteği için WhatsApp üzerinden hemen ulaşın.",
+          "en": "Message us on WhatsApp for door-to-door pickup, ocean/air freight, US customs, our 10,000 m² Florida warehouse, LTL/FTL distribution, and US legal support."
+        },
+        "ctaAd": {
+          "tr": "İletişim Sayfası",
+          "en": "Contact Page"
+        },
+        "ctaUrl": "iletisim",
+        "tel": "905316791014",
+        "telYazi": "+90 531 679 10 14",
+        "waEtiket": {
+          "tr": "WhatsApp'tan Yazın",
+          "en": "Chat on WhatsApp"
+        },
+        "waMesaj": {
+          "tr": "Merhaba IMPEXTUR, ABD'ye kargo ve ihracat hizmetleriniz için teklif almak istiyorum.",
+          "en": "Hello IMPEXTUR, I would like a quote for shipping and export services to the USA."
+        },
+        "vurguBg": "#cedc00",
+        "vurguYazi": "#06201e",
+        "koyuBg": "#0B2545",
+        "koyuYazi": "#ffffff",
+        "acikBg": "var(--mx-site-bg, #ffffff)",
+        "acikYazi": "var(--mx-site-text, #10201e)",
+        "accent": "var(--mx-site-primary, #0b5d57)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #10201e) 14%, transparent)",
+        "bgcolor": "#cedc00",
+        "color": "#06201e"
+      },
+      "data": [],
+      "id": "pg8557",
+      "path": "lojistik-cta-bant",
+      "local": "body",
+      "index": 18
+    },
+    {
+      "name": "WhatsApp Yuvarlak — yalnız ikon",
+      "description": "Köşede 56 px yuvarlak WhatsApp düğmesi; yazı etiketi olmadığından içeriği örtmez, çerez bandı açıkken yukarı çıkar, RTL'de karşı kenara geçer.",
+      "version": "1.0.0",
+      "icon": "web",
+      "category": "contact",
+      "subCategory": "floating-icon",
+      "tags": [
+        "whatsapp",
+        "floating",
+        "rtl"
+      ],
+      "desing": {
+        "number": "905316791014",
+        "name": "WhatsApp",
+        "zemin": "#0B6B4F",
+        "yazi": "#FFFFFF",
+        "golge": "var(--mx-site-text, #111318)"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data",
+        "alanlar": {}
+      },
+      "id": "1u9fte",
+      "path": "whatsapp-yuvarlak",
+      "local": "footer",
+      "index": 19
+    }
+  ]
+}

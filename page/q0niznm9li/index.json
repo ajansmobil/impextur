@@ -1,0 +1,34 @@
+{
+  "id": "q0niznm9li",
+  "name": {
+    "tr": "Gönderi Takip",
+    "en": "Track Shipment"
+  },
+  "description": {
+    "tr": "IMPEXTUR — Gönderi Takip",
+    "en": "IMPEXTUR — Track Shipment"
+  },
+  "keyword": {
+    "tr": "IMPEXTUR, Gönderi Takip",
+    "en": "IMPEXTUR, Track Shipment"
+  },
+  "path": "gonderi-takip",
+  "icon": "article",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "f9h6ve"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Gönderi Takip"
+  },
+  "date": "2026-12-31T10:14:16.243Z",
+  "update": "2026-12-31T10:18:09.829Z"
+}

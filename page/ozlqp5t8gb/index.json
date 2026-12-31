@@ -1,0 +1,34 @@
+{
+  "id": "ozlqp5t8gb",
+  "name": {
+    "tr": "Ürünlerimiz",
+    "en": "Our Products"
+  },
+  "description": {
+    "tr": "IMPEXTUR — Ürünlerimiz",
+    "en": "IMPEXTUR — Our Products"
+  },
+  "keyword": {
+    "tr": "IMPEXTUR, Ürünlerimiz",
+    "en": "IMPEXTUR, Our Products"
+  },
+  "path": "urunlerimiz",
+  "icon": "article",
+  "category": "",
+  "status": "pause",
+  "desing": {
+    "header": [],
+    "body": [
+      "t1ls01"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Ürünlerimiz"
+  },
+  "date": "2026-12-31T10:14:16.184Z",
+  "update": "2026-12-31T10:18:09.814Z"
+}

@@ -1,0 +1,184 @@
+{
+  "data": [
+    {
+      "id": "q0niznm9li",
+      "name": {
+        "tr": "Gönderi Takip",
+        "en": "Track Shipment"
+      },
+      "description": {
+        "tr": "IMPEXTUR — Gönderi Takip",
+        "en": "IMPEXTUR — Track Shipment"
+      },
+      "path": "gonderi-takip",
+      "icon": "article",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "f9h6ve"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "id": "6hzyawlcmz",
+      "name": {
+        "tr": "Fiyat Teklifi",
+        "en": "Get a Quote"
+      },
+      "description": {
+        "tr": "IMPEXTUR — Fiyat Teklifi",
+        "en": "IMPEXTUR — Get a Quote"
+      },
+      "path": "teklif-al",
+      "icon": "article",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "7rav3j"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "ozlqp5t8gb",
+      "name": {
+        "tr": "Ürünlerimiz",
+        "en": "Our Products"
+      },
+      "description": {
+        "tr": "IMPEXTUR — Ürünlerimiz",
+        "en": "IMPEXTUR — Our Products"
+      },
+      "path": "urunlerimiz",
+      "icon": "article",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "t1ls01"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "3v90y14zbl",
+      "name": {
+        "tr": "Hizmetler",
+        "en": "Services"
+      },
+      "description": {
+        "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava nakliye, ABD gümrük, Florida'da 10.000 m² depo, ABD geneli LTL/FTL dağıtım ve hukuk desteği.",
+        "en": "All-in-one from Turkey to the USA: door-to-door pickup, ocean + air freight, US customs, 10,000 m² Florida warehouse, nationwide LTL/FTL distribution, and legal support."
+      },
+      "path": "hizmetlerimiz",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "f9252p",
+          "6xfdqr",
+          "pg8557"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "name": {
+        "tr": "Kurumsal",
+        "en": "About"
+      },
+      "status": "play",
+      "category": "",
+      "id": "yvi9dlb59o",
+      "url": "",
+      "path": "kurumsal",
+      "index": 4,
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "pathnext": "hakkimizda",
+      "description": {
+        "tr": "IMPEXTUR kurumsal bilgileri: Türkiye'den ABD'ye kapıdan alım, deniz + hava nakliye, gümrük, Florida 10.000 m² depo, dağıtım ve hukuk desteği.",
+        "en": "IMPEXTUR corporate profile: end-to-end Turkey-to-USA pickup, ocean and air freight, US customs, 10,000 m² Florida warehouse, distribution, and legal support."
+      }
+    },
+    {
+      "name": {
+        "tr": "Ürünler",
+        "en": "Products"
+      },
+      "status": "pause",
+      "category": "",
+      "id": "hs54qzyeyo",
+      "url": "",
+      "path": "urunler",
+      "index": 5,
+      "icon": "home",
+      "desing": {
+        "header": [],
+        "body": [
+          "t1plpr"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "IMPEXTUR — Ürünler",
+        "en": "IMPEXTUR — Products"
+      }
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact"
+      },
+      "status": "play",
+      "category": "",
+      "id": "xnzu5au0ag",
+      "url": "",
+      "path": "iletisim",
+      "index": 6,
+      "icon": "home",
+      "desing": {
+        "header": [],
+        "body": [
+          "nehw02",
+          "fhxr98",
+          "pg8557"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "IMPEXTUR ile WhatsApp (+90 531 679 10 14) üzerinden doğrudan iletişime geçin.",
+        "en": "Contact IMPEXTUR directly via WhatsApp (+90 531 679 10 14)."
+      }
+    }
+  ],
+  "desc": [],
+  "desing": {
+    "header": [],
+    "body": [],
+    "footer": []
+  },
+  "modulestatus": {
+    "page": true,
+    "bgimg": true,
+    "detail": true,
+    "body": true
+  }
+}

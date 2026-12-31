@@ -1,0 +1,60 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "IMPEXTUR — Türkiye'den ABD'ye tek elden kargo ve ihracat: kapıdan alım, deniz ve hava nakliye, ABD gümrük, Florida'da 10.000 m² depo, ABD geneli LTL/FTL dağıtım ve hukuk desteği.",
+    "en": "IMPEXTUR — End-to-end cargo and export from Turkey to the USA: door-to-door pickup, ocean and air freight focused on Florida, US customs clearance, 10,000 m² Florida warehouse, nationwide LTL/FTL distribution, and US legal support."
+  },
+  "keyword": {
+    "tr": "IMPEXTUR, Türkiye ABD kargo, Amerika ihracat lojistik, Florida 10000 m2 depo, ABD gümrük, LTL FTL dağıtım, ABD hukuk desteği",
+    "en": "IMPEXTUR, Turkey to USA cargo, USA export logistics, 10000 m2 Florida warehouse, US customs clearance, LTL FTL USA distribution, US business legal support"
+  },
+  "category": "Kurumsal",
+  "name": "IMPEXTUR",
+  "domain": "impextur.ajansmobil.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": false,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.svg",
+  "multi": true,
+  "yapi": "kurumsal",
+  "sektor": "lojistik",
+  "firma": {
+    "unvan": "IMPEXTUR",
+    "telefon": "+90 531 679 10 14",
+    "site": "https://impextur.ajansmobil.com"
+  },
+  "siteType": "kurumsal",
+  "publishMode": "static",
+  "font": {
+    "heading": "montserrat",
+    "body": "source-sans-3"
+  },
+  "colorScheme": "auto",
+  "theme_color": "#986B00",
+  "cssTokens": {
+    "--mx-radius-sm": "0px",
+    "--mx-radius-md": "2px",
+    "--mx-radius-lg": "2px",
+    "--mx-radius-xl": "4px",
+    "--mx-shadow-md": "none",
+    "--mx-dur": "420ms",
+    "--mx-ease": "cubic-bezier(.2,.8,.2,1.2)"
+  },
+  "temaTanim": "lojistik-rota",
+  "phone": "+90 531 679 10 14",
+  "social": {
+    "whatsapp": "https://wa.me/905316791014"
+  }
+}

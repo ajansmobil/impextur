@@ -1,0 +1,168 @@
+{
+  "header": [
+    "vey1el"
+  ],
+  "body": [
+    "3x72xv",
+    "f9252p",
+    "t1st01",
+    "6xfdqr",
+    "pg8557"
+  ],
+  "footer": [
+    "txt39m",
+    "1u9fte"
+  ],
+  "headerdefault": [
+    "vey1el"
+  ],
+  "bodydefault": [],
+  "footerdefault": [
+    "txt39m",
+    "1u9fte"
+  ],
+  "headtop": "",
+  "headbottom": "",
+  "colors": {
+    "lite": [
+      {
+        "name": "--color1--",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "--color2--",
+        "value": "#F4EBE0"
+      },
+      {
+        "name": "--bg--",
+        "value": "#FEF7EE"
+      },
+      {
+        "name": "--text--",
+        "value": "#311D00"
+      },
+      {
+        "name": "--button--",
+        "value": "#986B00"
+      },
+      {
+        "name": "--buttonText--",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "--accent--",
+        "value": "#319661"
+      },
+      {
+        "name": "--muted--",
+        "value": "#70675D"
+      },
+      {
+        "name": "--link--",
+        "value": "#007745"
+      },
+      {
+        "name": "--border--",
+        "value": "#8E8579"
+      },
+      {
+        "name": "--focus--",
+        "value": "#9C6E00"
+      },
+      {
+        "name": "--danger--",
+        "value": "#C9302D"
+      },
+      {
+        "name": "--onDanger--",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "--success--",
+        "value": "#1D7D3E"
+      },
+      {
+        "name": "--onSuccess--",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "--placeholder--",
+        "value": "#76716A"
+      },
+      {
+        "name": "--inputBg--",
+        "value": "#FFFFFF"
+      }
+    ],
+    "dark": [
+      {
+        "name": "--color1--",
+        "value": "#2B2318"
+      },
+      {
+        "name": "--color2--",
+        "value": "#352B1F"
+      },
+      {
+        "name": "--bg--",
+        "value": "#20180E"
+      },
+      {
+        "name": "--text--",
+        "value": "#F3E5D5"
+      },
+      {
+        "name": "--button--",
+        "value": "#CB9C48"
+      },
+      {
+        "name": "--buttonText--",
+        "value": "#120C04"
+      },
+      {
+        "name": "--accent--",
+        "value": "#6AB889"
+      },
+      {
+        "name": "--muted--",
+        "value": "#ACA399"
+      },
+      {
+        "name": "--link--",
+        "value": "#70BF90"
+      },
+      {
+        "name": "--border--",
+        "value": "#797065"
+      },
+      {
+        "name": "--focus--",
+        "value": "#D5A552"
+      },
+      {
+        "name": "--danger--",
+        "value": "#EA6B60"
+      },
+      {
+        "name": "--onDanger--",
+        "value": "#150A09"
+      },
+      {
+        "name": "--success--",
+        "value": "#5CB572"
+      },
+      {
+        "name": "--onSuccess--",
+        "value": "#071009"
+      },
+      {
+        "name": "--placeholder--",
+        "value": "#A39D96"
+      },
+      {
+        "name": "--inputBg--",
+        "value": "#2B2318"
+      }
+    ]
+  }
+}
