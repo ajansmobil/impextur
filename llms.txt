@@ -9,7 +9,6 @@ Web: https://impextur.ajansmobil.com/tr/ · Telefon: +90 531 679 10 14 · Diller
 - [Hizmetler](https://impextur.ajansmobil.com/tr/hizmetlerimiz/): Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava nakliye, ABD gümrük, Florida'da 10.000 m² depo, ABD geneli LTL/FTL dağıtım ve hukuk desteği.
 - [Kurumsal](https://impextur.ajansmobil.com/tr/hakkimizda/): IMPEXTUR kurumsal bilgileri: Türkiye'den ABD'ye kapıdan alım, deniz + hava nakliye, gümrük, Florida 10.000 m² depo, dağıtım ve hukuk desteği.
 - [İletişim](https://impextur.ajansmobil.com/tr/iletisim/): İmpextur İnşaat İthalat İhracat Ticaret Limited Şirketi iletişim bilgileri: Gaziantep adres, +90 342 221 00 02, info@impextur.com ve WhatsApp (+90 531 679 10 14).
-- [Gizlilik Politikası](https://impextur.ajansmobil.com/tr/gizlilik-politikasi/): Bu Gizlilik Politikası, IMPEXTUR tarafından işletilen https://impextur.ajansmobil.com internet sitesini ziyaret ettiğinizde ve hizmetlerimizi…
 - [Hakkımızda](https://impextur.ajansmobil.com/tr/hakkimizda/): IMPEXTUR, Türkiye'den ABD'ye tek elden kargo, ihracat lojistiği, Florida 10.000 m² depolama, ABD geneli dağıtım ve hukuk desteği sunar.
 - [Misyonumuz](https://impextur.ajansmobil.com/tr/misyon/): IMPEXTUR misyonu: Türkiye'den ABD'ye ihracat ve kargo süreçlerini tek elden, şeffaf ve güvenilir biçimde yönetmek.
 - [Vizyonumuz](https://impextur.ajansmobil.com/tr/vizyon/): IMPEXTUR vizyonu: Türkiye–ABD ihracat koridorunda Florida odaklı en güvenilir tek elden lojistik ve iş ortağı olmak.
@@ -19,12 +18,12 @@ Web: https://impextur.ajansmobil.com/tr/ · Telefon: +90 531 679 10 14 · Diller
 - [Kullanıcı Hakları](https://impextur.ajansmobil.com/tr/kullanicahaklari/): https://impextur.ajansmobil.com internet sitesini kullanan herkes, yürürlükteki mevzuattan doğan haklara sahiptir.
 - [Yasal Uyarı](https://impextur.ajansmobil.com/tr/yasaluyari/): https://impextur.ajansmobil.com internet sitesi IMPEXTUR tarafından işletilmektedir.
 - [Çerez Politikası](https://impextur.ajansmobil.com/tr/cerez-politikasi/): IMPEXTUR (impextur.ajansmobil.com) internet sitesinde kullanılan çerezler, amaçları ve tercih yönetimi hakkında çerez politikası.
-- [ABD'de Firmalara Hukuk Desteği](https://impextur.ajansmobil.com/tr/abd-hukuk-destegi/): ABD pazarında ticaret yapan firmalar için ticari ve operasyonel hukuk desteği sunuyoruz.
-- [ABD Geneli Dağıtım (LTL & FTL)](https://impextur.ajansmobil.com/tr/abd-geneli-dagitim/): Parça (LTL) ve toplu (FTL) taşıma seçenekleriyle ABD'nin her yerine güvenilir dağıtım yapıyoruz.
-- [Florida'da 10.000 m² Depo](https://impextur.ajansmobil.com/tr/florida-10000-m2-depo/): Florida'daki 10.000 m² depomuzla ABD içinde güvenli stoklama, elleçleme ve hızlı sevkiyat merkezi sunuyoruz.
-- [ABD Gümrük İşlemleri](https://impextur.ajansmobil.com/tr/abd-gumruk-islemleri/): ABD ithalat gümrük işlemlerini mevzuata tam uyumlu, eksiksiz belge yönetimiyle tamamlıyoruz.
-- [Deniz ve Hava Nakliye (Florida)](https://impextur.ajansmobil.com/tr/deniz-ve-hava-nakliye/): Florida odaklı gemi ve uçak kargo hatlarıyla yükünüzü Türkiye'den ABD'ye güvenle taşıyoruz.
 - [Türkiye'de Kapıdan Teslim Alım](https://impextur.ajansmobil.com/tr/kapidan-teslim-alim/): Ürünlerinizi Türkiye'deki adresinizden kapıdan teslim alıyor, ABD sevkiyatına uygun biçimde hazırlıyoruz.
+- [Deniz ve Hava Nakliye (Florida)](https://impextur.ajansmobil.com/tr/deniz-ve-hava-nakliye/): Florida odaklı gemi ve uçak kargo hatlarıyla yükünüzü Türkiye'den ABD'ye güvenle taşıyoruz.
+- [ABD Gümrük İşlemleri](https://impextur.ajansmobil.com/tr/abd-gumruk-islemleri/): ABD ithalat gümrük işlemlerini mevzuata tam uyumlu, eksiksiz belge yönetimiyle tamamlıyoruz.
+- [Florida'da 10.000 m² Depo](https://impextur.ajansmobil.com/tr/florida-10000-m2-depo/): Florida'daki 10.000 m² depomuzla ABD içinde güvenli stoklama, elleçleme ve hızlı sevkiyat merkezi sunuyoruz.
+- [ABD Geneli Dağıtım (LTL & FTL)](https://impextur.ajansmobil.com/tr/abd-geneli-dagitim/): Parça (LTL) ve toplu (FTL) taşıma seçenekleriyle ABD'nin her yerine güvenilir dağıtım yapıyoruz.
+- [ABD'de Firmalara Hukuk Desteği](https://impextur.ajansmobil.com/tr/abd-hukuk-destegi/): ABD pazarında ticaret yapan firmalar için ticari ve operasyonel hukuk desteği sunuyoruz.
 
 ## Diger
 - [sitemap.xml](https://impextur.ajansmobil.com/sitemap.xml): tum URL listesi

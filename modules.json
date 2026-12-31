@@ -22,28 +22,29 @@
           "tr": "Menüyü kapat",
           "en": "Close menu"
         },
-        "logobg": "#ffffff",
+        "logobg": "#FFFFFF",
         "logoborder": "none",
         "logoradius": "6px",
         "logopad": "6px 12px",
         "logopadmobil": "4px 8px",
-        "logomaxh": "54px",
+        "logomaxh": "48px",
         "logoimg": "",
-        "tekSatir": "",
-        "langcolor": "currentColor",
+        "tekSatir": true,
+        "langcolor": "#FFFFFF",
         "langbg": "transparent",
         "logoDark": "",
         "duzen": "",
         "ctaText": {
-          "tr": "WhatsApp",
-          "en": "WhatsApp"
+          "tr": "Teklif Al",
+          "en": "Get a Quote"
         },
         "ctaHref": "https://wa.me/905316791014",
         "temaDugmesi": "",
         "temaAnahtar": ""
       },
       "version": "1.0.0",
-      "icon": "menu"
+      "icon": "menu",
+      "siteOzel": true
     },
     {
       "name": "Slider",
@@ -74,7 +75,7 @@
         },
         "margin": "30px 0px 30px 0px",
         "stil": "",
-        "linkcolor": "var(--mx-site-primary, #134074)"
+        "linkcolor": "var(--mx-site-primary, #0B2545)"
       },
       "data": [
         {
@@ -112,7 +113,8 @@
       ],
       "version": "1.0.0",
       "icon": "contact_mail",
-      "index": 2
+      "index": 2,
+      "siteOzel": true
     },
     {
       "name": "Maps",
@@ -163,7 +165,7 @@
         "opacity": "0.5",
         "font-size": "32",
         "backgroundcolor": "#0B2545",
-        "menu-active": "#134074",
+        "menu-active": "#0B2545",
         "stil": "",
         "activetext": "#fff",
         "textcolor": "#fff",
@@ -172,7 +174,7 @@
         "card_shadow": "0 10px 28px rgba(0, 0, 0, 0.08)",
         "color": "var(--mx-site-text, #111111)",
         "colortitle": "var(--mx-site-text, #111111)",
-        "coloractive": "var(--mx-site-primary, #134074)",
+        "coloractive": "var(--mx-site-primary, #0B2545)",
         "ui": {
           "tr": {
             "home": "Anasayfa",
@@ -217,7 +219,8 @@
         }
       },
       "version": "1.0.0",
-      "icon": "web"
+      "icon": "web",
+      "siteOzel": true
     },
     {
       "name": "Footer 1",
@@ -240,7 +243,8 @@
       "data": [],
       "version": "1.0.0",
       "icon": "web_asset",
-      "index": 5
+      "index": 5,
+      "siteOzel": true
     },
     {
       "id": "t1ls01",
@@ -341,8 +345,8 @@
       "icon": "monitoring",
       "desing": {
         "max": "1240px",
-        "gradient": "linear-gradient(135deg, #0B2545 0%, #134074 100%)",
-        "numbercolor": "#FBBF24",
+        "gradient": "#0B2545",
+        "numbercolor": "#CB9C48",
         "labelcolor": "#F1F5F9",
         "stil": "",
         "iconsize": "48px",
@@ -386,7 +390,8 @@
           "icon": "verified"
         }
       ],
-      "index": 8
+      "index": 8,
+      "siteOzel": true
     },
     {
       "id": "t1ct01",
@@ -398,7 +403,7 @@
       "icon": "campaign",
       "desing": {
         "max": "1240px",
-        "gradient": "linear-gradient(135deg, #0B2545 0%, #134074 100%)",
+        "gradient": "linear-gradient(135deg, #0B2545 0%, #0B2545 100%)",
         "btnbg": "#0B6B4F",
         "btncolor": "#ffffff",
         "title": {
@@ -549,7 +554,8 @@
       "path": "hizmet-grid-1",
       "local": "body",
       "data": [],
-      "index": 12
+      "index": 12,
+      "siteOzel": true
     },
     {
       "name": "Page Desing 2",
@@ -557,7 +563,7 @@
         "height": "100",
         "opacity": "0.5",
         "font-size": "50",
-        "backgroundcolor": "#000",
+        "backgroundcolor": "#0B2545",
         "textcolor": "#fff",
         "category": "page"
       },
@@ -876,7 +882,7 @@
           "tr": "Türkiye'den ABD'ye tek elden: kapıdan alım, deniz + hava, gümrük, depo, dağıtım, hukuk. Florida'da 10.000 m² depomuzla yükünüzü güvenle ABD'nin her noktasına ulaştırıyoruz.",
           "en": "All-in-one from Turkey to the USA: door-to-door pickup, ocean + air freight, US customs, Florida warehouse, nationwide distribution, and legal support. Backed by our 10,000 m² facility in Florida."
         },
-        "img": "",
+        "img": "hero.webp",
         "alt": {
           "tr": "IMPEXTUR Türkiye ABD kargo ve ihracat lojistiği",
           "en": "IMPEXTUR Turkey to USA cargo and export logistics"
@@ -981,23 +987,24 @@
         },
         "bg": "#0B2545",
         "yazi": "#ffffff",
-        "muted": "color-mix(in srgb, #ffffff 80%, #06201e)",
+        "muted": "color-mix(in srgb, #ffffff 82%, #0B2545)",
         "kartBg": "var(--mx-site-bg, #ffffff)",
-        "kartYazi": "var(--mx-site-text, #10201e)",
-        "kartMuted": "color-mix(in srgb, var(--mx-site-text, #10201e) 70%, var(--mx-site-bg, #ffffff))",
-        "accent": "#134074",
+        "kartYazi": "var(--mx-site-text, #311D00)",
+        "kartMuted": "color-mix(in srgb, var(--mx-site-text, #311D00) 70%, var(--mx-site-bg, #FEF7EE))",
+        "accent": "#0B2545",
         "accentText": "#ffffff",
-        "vurgu": "#cedc00",
-        "vurguYazi": "#06201e",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #10201e) 12%, transparent)",
-        "bgcolor": "#06201e",
+        "vurgu": "#CB9C48",
+        "vurguYazi": "#0B2545",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #311D00) 12%, transparent)",
+        "bgcolor": "#0B2545",
         "color": "#ffffff"
       },
       "data": [],
       "id": "3x72xv",
       "path": "lojistik-hero-panel",
       "local": "body",
-      "index": 16
+      "index": 16,
+      "siteOzel": true
     },
     {
       "name": {
@@ -1143,7 +1150,7 @@
         "kartBg": "var(--mx-site-surface-2, #f1f6f5)",
         "accent": "var(--mx-site-text)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurgu": "#cedc00",
+        "vurgu": "#CB9C48",
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #10201e) 14%, transparent)",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
         "color": "var(--mx-site-text, #10201e)"
@@ -1152,7 +1159,8 @@
       "id": "6xfdqr",
       "path": "lojistik-surec",
       "local": "body",
-      "index": 17
+      "index": 17,
+      "siteOzel": true
     },
     {
       "name": {
@@ -1200,23 +1208,24 @@
           "tr": "Merhaba IMPEXTUR, ABD'ye kargo ve ihracat hizmetleriniz için teklif almak istiyorum.",
           "en": "Hello IMPEXTUR, I would like a quote for shipping and export services to the USA."
         },
-        "vurguBg": "#cedc00",
-        "vurguYazi": "#06201e",
+        "vurguBg": "#CB9C48",
+        "vurguYazi": "#0B2545",
         "koyuBg": "#0B2545",
-        "koyuYazi": "#ffffff",
+        "koyuYazi": "#FFFFFF",
         "acikBg": "var(--mx-site-bg, #ffffff)",
-        "acikYazi": "var(--mx-site-text, #10201e)",
-        "accent": "var(--mx-site-primary, #0b5d57)",
+        "acikYazi": "var(--mx-site-text, #311D00)",
+        "accent": "var(--mx-site-primary, #986B00)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #10201e) 14%, transparent)",
-        "bgcolor": "#cedc00",
-        "color": "#06201e"
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #311D00) 14%, transparent)",
+        "bgcolor": "#0B2545",
+        "color": "#FFFFFF"
       },
       "data": [],
       "id": "pg8557",
       "path": "lojistik-cta-bant",
       "local": "body",
-      "index": 18
+      "index": 18,
+      "siteOzel": true
     },
     {
       "name": "WhatsApp Yuvarlak — yalnız ikon",

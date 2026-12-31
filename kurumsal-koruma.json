@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "tarih": "2026-12-31T12:59:21.999Z",
+      "islem": "sayfa yaması (0k2nfi1ggi)",
+      "soz": "P0-3 cift gizlilik kaydini tek kanonik gizlilikpolitikasi yap ve gizlilik-politikasi yonlendir",
+      "ihlaller": [
+        {
+          "tur": "kapatma",
+          "birim": "gizlilikpolitikasi",
+          "satir": "0k2nfi1ggi",
+          "mesaj": "«Gizlilik Politikası» (kurumsal/gizlilik-politikasi, id:0k2nfi1ggi) kapatılamaz (status pause)"
+        }
+      ]
+    }
+  ]
+}

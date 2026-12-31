@@ -15,7 +15,7 @@
   "path": "gizlilik-politikasi",
   "icon": "article",
   "category": "",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -34,7 +34,7 @@
     "en": "Privacy Policy"
   },
   "date": "2026-12-31T10:14:16.194Z",
-  "update": "2026-12-31T10:20:33.020Z",
+  "update": "2026-12-31T12:59:21.999Z",
   "sablonIzi": "b0f5d2b168898f3f",
   "sablonIziDil": {
     "en": "ba9099dd9de68894"
