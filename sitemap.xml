@@ -30,6 +30,42 @@
         <priority>1.0</priority>
     </url>
     <url>
+        <loc>https://impextur.ajansmobil.com/tr/gonderi-takip/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://impextur.ajansmobil.com/tr/gonderi-takip/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://impextur.ajansmobil.com/en/gonderi-takip/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://impextur.ajansmobil.com/tr/gonderi-takip/" />
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://impextur.ajansmobil.com/en/gonderi-takip/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://impextur.ajansmobil.com/tr/gonderi-takip/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://impextur.ajansmobil.com/en/gonderi-takip/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://impextur.ajansmobil.com/tr/gonderi-takip/" />
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://impextur.ajansmobil.com/tr/teklif-al/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://impextur.ajansmobil.com/tr/teklif-al/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://impextur.ajansmobil.com/en/teklif-al/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://impextur.ajansmobil.com/tr/teklif-al/" />
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://impextur.ajansmobil.com/en/teklif-al/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://impextur.ajansmobil.com/tr/teklif-al/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://impextur.ajansmobil.com/en/teklif-al/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://impextur.ajansmobil.com/tr/teklif-al/" />
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://impextur.ajansmobil.com/tr/hizmetlerimiz/</loc>
         <xhtml:link rel="alternate" hreflang="tr" href="https://impextur.ajansmobil.com/tr/hizmetlerimiz/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://impextur.ajansmobil.com/en/hizmetlerimiz/" />

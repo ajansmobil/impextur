@@ -15,7 +15,7 @@
   "path": "teklif-al",
   "icon": "article",
   "category": "",
-  "status": "pause",
+  "status": "play",
   "desing": {
     "header": [],
     "body": [
@@ -30,5 +30,5 @@
     "tr": "Fiyat Teklifi"
   },
   "date": "2026-12-31T10:14:16.231Z",
-  "update": "2026-12-31T10:18:09.822Z"
+  "update": "2027-01-01T14:00:46.351Z"
 }

@@ -681,7 +681,7 @@
           "tr": "Teklif Talebi Gönder",
           "en": "Send Quote Request"
         },
-        "formAction": "",
+        "formAction": "https://mx-impextur.yunusevgane.workers.dev/quote",
         "hoursTitle": {
           "tr": "Çalışma Saatleri",
           "en": "Working Hours"
@@ -697,6 +697,14 @@
         "address": {
           "tr": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep",
           "en": "İncilipınar Mah. Şehit Yusuf Erin Cad. Çayırlı İş Mrk. B Blok Kat:6 No:22 Gaziantep, Turkey"
+        },
+        "servicePlaceholder": {
+          "tr": "Hizmet Seçiniz",
+          "en": "Select a Service"
+        },
+        "services": {
+          "tr": "web|Web Tasarım|mobil|Mobil Uygulama|seo|SEO Hizmeti|sosyal|Sosyal Medya|reklam|Reklam Yönetimi|foto|Fotoğraf Çekimi",
+          "en": "web|Web Design|mobil|Mobile App|seo|SEO Service|sosyal|Social Media|reklam|Ad Management|foto|Photography"
         }
       },
       "category": "contact",
@@ -766,7 +774,7 @@
           "tr": "Size verilen takip kodunu yazarak güncel durumu görün.",
           "en": "Enter the tracking code you were given to see the current status."
         },
-        "apiUrl": "",
+        "apiUrl": "https://mx-impextur.yunusevgane.workers.dev/track",
         "kodEtiket": {
           "tr": "Takip kodu",
           "en": "Tracking code"
@@ -780,8 +788,8 @@
           "en": "Look up"
         },
         "ipucu": {
-          "tr": "Örnek kayıt kodu: ORNEK-0001",
-          "en": "Sample record code: ORNEK-0001"
+          "en": "Try a sample code: IMP-4830",
+          "tr": "Örnek kayıt kodu: IMP-4830"
         },
         "bekleniyor": {
           "tr": "Sorgulanıyor…",
@@ -823,20 +831,7 @@
           "tr": "Hareketler",
           "en": "History"
         },
-        "adimlar": {
-          "tr": [
-            "Alındı",
-            "İşlemde",
-            "Hazır",
-            "Tamamlandı"
-          ],
-          "en": [
-            "Received",
-            "In progress",
-            "Ready",
-            "Completed"
-          ]
-        },
+        "adimlar": "Alindi|Liman & Gemisi|Gumruk|Son Mil|Teslim",
         "adimTamam": {
           "tr": "tamamlandı",
           "en": "completed"
@@ -856,37 +851,124 @@
         "noscript": {
           "tr": "Sorgu için tarayıcınızda JavaScript açık olmalıdır.",
           "en": "JavaScript must be enabled in your browser to run the lookup."
-        }
+        },
+        "durumRenkler": "#94A3B8|#0D9488|#F59E0B|#6366F1|#0D9488",
+        "durumlar": "Alindi|Liman & Gemisi|Gumruk|Son Mil|Teslim"
       },
       "data": [
         {
-          "kod": "ORNEK-0001",
-          "adim": 1,
-          "durum": {
-            "tr": "İşlemde",
-            "en": "In progress"
-          },
-          "aciklama": {
-            "tr": "Bu örnek kaydı kendi verinizle değiştirin ya da desing.apiUrl tanımlayın.",
-            "en": "Replace this sample record with your own data or set desing.apiUrl."
-          },
-          "tarih": "",
-          "gecmis": [
+          "adimlar": [
             {
-              "tarih": "",
-              "metin": {
-                "tr": "Kayıt alındı",
-                "en": "Record received"
-              }
+              "ad": "Alindi",
+              "not": "Gonderi alindi",
+              "tarih": "05.12.2026",
+              "yer": "Gaziantep Depo"
             },
             {
-              "tarih": "",
-              "metin": {
-                "tr": "İşleme başlandı",
-                "en": "Processing started"
-              }
+              "ad": "Liman & Gemisi",
+              "not": "Houston rotasi gemiye yuklendi",
+              "tarih": "07.12.2026",
+              "yer": "Mersin Limani"
+            },
+            {
+              "ad": "Gumruk",
+              "not": "Gumruk islemleri tamamlandi",
+              "tarih": "16.12.2026",
+              "yer": "Houston Limani"
+            },
+            {
+              "ad": "Son Mil",
+              "not": "Florida deposundan son noktaya gonderildi",
+              "tarih": "19.12.2026",
+              "yer": "Houston"
+            },
+            {
+              "ad": "Teslim",
+              "not": "Teslim edildi",
+              "tarih": "21.12.2026",
+              "yer": "Houston (TX)"
             }
-          ]
+          ],
+          "durum": 4,
+          "kod": "IMP-4830",
+          "orijin": "Gaziantep (TR)",
+          "varis": "Houston (US)"
+        },
+        {
+          "adimlar": [
+            {
+              "ad": "Alindi",
+              "not": "Gonderi alindi",
+              "tarih": "02.01.2027",
+              "yer": "Gaziantep Depo"
+            },
+            {
+              "ad": "Liman & Gemisi",
+              "not": "New York rotasi gemiye yuklendi",
+              "tarih": "04.01.2027",
+              "yer": "Mersin Limani"
+            },
+            {
+              "ad": "Gumruk",
+              "not": "Bekleniyor",
+              "tarih": "",
+              "yer": "New York Limani"
+            },
+            {
+              "ad": "Son Mil",
+              "not": "",
+              "tarih": "",
+              "yer": ""
+            },
+            {
+              "ad": "Teslim",
+              "not": "",
+              "tarih": "",
+              "yer": ""
+            }
+          ],
+          "durum": 2,
+          "kod": "IMP-4821",
+          "orijin": "Gaziantep (TR)",
+          "varis": "New York (US)"
+        },
+        {
+          "adimlar": [
+            {
+              "ad": "Alindi",
+              "not": "Gonderi alindi, etiketlendi",
+              "tarih": "28.12.2026",
+              "yer": "Istanbul Depo"
+            },
+            {
+              "ad": "Liman & Gemisi",
+              "not": "Transpasifik gemiye yuklendi",
+              "tarih": "30.12.2026",
+              "yer": "Ambarli Limani"
+            },
+            {
+              "ad": "Gumruk",
+              "not": "Bekleniyor",
+              "tarih": "",
+              "yer": "Los Angeles Limani"
+            },
+            {
+              "ad": "Son Mil",
+              "not": "",
+              "tarih": "",
+              "yer": ""
+            },
+            {
+              "ad": "Teslim",
+              "not": "",
+              "tarih": "",
+              "yer": ""
+            }
+          ],
+          "durum": 1,
+          "kod": "IMP-4836",
+          "orijin": "Istanbul (TR)",
+          "varis": "Los Angeles (US)"
         }
       ],
       "id": "f9h6ve",
@@ -1093,7 +1175,8 @@
             },
             "url": "abd-hukuk-destegi"
           }
-        ]
+        ],
+        "waMesaj": ""
       },
       "data": [],
       "id": "3x72xv",
@@ -1551,7 +1634,22 @@
         "metin": {
           "tr": "Tek elden operasyon, kendi ABD depo altyapımız ve hukuki destek gücümüzle ihracatınızı güvenle büyütüyoruz.",
           "en": "Single-source accountability, our own Florida warehouse, and dedicated US legal support built specifically for the Turkey–USA corridor."
-        }
+        },
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "img": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {

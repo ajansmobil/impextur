@@ -13,7 +13,7 @@
       "path": "gonderi-takip",
       "icon": "article",
       "category": "",
-      "status": "pause",
+      "status": "play",
       "desing": {
         "header": [],
         "body": [
@@ -36,7 +36,7 @@
       "path": "teklif-al",
       "icon": "article",
       "category": "",
-      "status": "pause",
+      "status": "play",
       "desing": {
         "header": [],
         "body": [
